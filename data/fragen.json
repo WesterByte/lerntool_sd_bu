@@ -6964,32 +6964,32 @@
     {
      "id": "A",
      "text": "Beim Speichern des Sofortauftrags wird dann automatisch eine Auslieferung der Lieferungsart BV angelegt und ein Dokument ausgedruckt, das dem Kunden als Rechnung mitgegeben werden kann",
-     "richtig": false
+     "richtig": true
     },
     {
      "id": "B",
      "text": "Ein Einteilungstyp wird nicht verwendet, wenn Sie keine Ware ausliefern",
-     "richtig": false
+     "richtig": true
     },
     {
      "id": "C",
      "text": "Jeder Verkaufsbeleg kann mit Bezug auf einen vorhandenen Verkaufsbeleg angelegt werden",
-     "richtig": false
+     "richtig": true
     },
     {
      "id": "D",
      "text": "In einem Partnerrollenschema können Mitarbeiter in Ihrem eigenen Unternehmen Partnerrollen der Partnerart Personal übernehmen",
-     "richtig": true
+     "richtig": false
     },
     {
      "id": "E",
      "text": "Für einen Einteilungstyp ist immer ein Positionstyp erforderlich",
-     "richtig": true
+     "richtig": false
     },
     {
      "id": "F",
      "text": "Im Customizing können Sie das Feld Dialog Unvollständigkeit konfigurieren, über das Sie steuern können, ob unvollständige Verkaufsbelege gesichert werden",
-     "richtig": true
+     "richtig": false
     }
    ],
    "anzahlRichtig": 3

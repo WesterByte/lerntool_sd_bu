@@ -1765,13 +1765,13 @@ E[238] = dict(ref=[("S46000",94),("S46000",95),("S46001",36)],
  frage="Welche Geschäftspartnerrollen braucht ein Kunde im Vertrieb mindestens?")
 
 E[239] = dict(ref=[("S4605",164),("S4605",194),("S4605",224),("S4605",246),("S4605",272)],
- A="Falsch. Die Aussage stimmt laut Buch nicht: Beim Sofortauftrag erhält der Kunde keine Rechnung, das ist nur beim Barverkauf so.",
- B="Falsch. Die Aussage stimmt laut Buch nicht: Einteilungstypen gibt es auch ohne Auslieferung.",
- C="Falsch. Die Aussage stimmt laut Buch nicht: Kopieren mit Bezug setzt eine passende Kopiersteuerung voraus.",
- D="Richtig. Laut Buch zutreffend: Eigene Mitarbeiter können Rollen der Partnerart Personal übernehmen.",
- E="Richtig. Laut Buch zutreffend: Ein Einteilungstyp hängt immer an einem Positionstyp.",
- F="Richtig. Laut Buch zutreffend: Über Dialog Unvollständigkeit in der Belegart steuert man, ob unvollständige Belege gesichert werden dürfen.",
- hinweis="Achtung: Die Frage verlangt die falschen Aussagen, der Fragenkatalog markiert hier aber die laut Buch zutreffenden. Die Erklärungen folgen dem Katalog und nennen jeweils die Buchaussage.",
+ A="Richtig. Die Aussage stimmt nicht: Beim Sofortauftrag erhält der Kunde keine Rechnung, das gibt es nur beim Barverkauf.",
+ B="Richtig. Die Aussage stimmt nicht: Einteilungstypen gibt es auch ohne Auslieferung, z. B. bei Leistungspositionen.",
+ C="Richtig. Die Aussage stimmt nicht: Kopieren mit Bezug setzt eine passende Kopiersteuerung voraus.",
+ D="Falsch. Die Aussage stimmt: Eigene Mitarbeiter können Rollen der Partnerart Personal übernehmen.",
+ E="Falsch. Die Aussage stimmt: Ein Einteilungstyp hängt immer an einem Positionstyp.",
+ F="Falsch. Die Aussage stimmt: Über Dialog Unvollständigkeit in der Belegart steuert man, ob unvollständige Belege gesichert werden dürfen.",
+ hinweis="Gesucht sind die unzutreffenden Aussagen; „Richtig“ heißt hier: die Aussage ist falsch und muss markiert werden. Die Excel markiert hier die zutreffenden Aussagen; der Lösungsschlüssel wurde im Konverter nach dem Buch korrigiert.",
  frage="Wann ist eine Kopiersteuerung zwischen zwei Verkaufsbelegarten nötig?")
 
 E[240] = dict(ref=[("S4605",249),("S4605",250)],

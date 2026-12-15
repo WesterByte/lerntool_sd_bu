@@ -18,6 +18,9 @@ Die Anzahl richtiger Antworten wird aus den Markierungen berechnet.
 Hinweise wie "Auf diese Frage gibt es 2 richtige Antworten" werden aus dem
 Fragetext entfernt (die App zeigt den Hinweis selbst an). Weicht ein solcher
 Hinweis von der Zahl der Markierungen ab, gibt das Skript eine Warnung aus.
+
+Bekannte Fehler im Lösungsschlüssel der Excel werden über KORREKTUREN (unten)
+fest korrigiert, damit sie auch nach einem neuen Import erhalten bleiben.
 """
 import json
 import re
@@ -36,6 +39,18 @@ SPALTE_WAHR = 6      # F  True/False
 SPALTE_YES = 7       # G  YES
 SPALTE_X = 8         # H  X
 SPALTE_RF = 11       # K  R/F
+
+# Korrekturen am Lösungsschlüssel: Fragenummer -> Anfänge der Antworttexte, die richtig sind.
+# Greift nur, wenn alle genannten Antworten in der Frage gefunden werden; sonst Warnung.
+KORREKTUREN = {
+    # Frage 239 fragt nach den falschen Aussagen; die Excel markiert die laut Buch
+    # zutreffenden (S4605 S. 164, 194, 224, 246, 272). Abgestimmt mit Kevin am 15.12.2026.
+    239: [
+        "Beim Speichern des Sofortauftrags",
+        "Ein Einteilungstyp wird nicht verwendet",
+        "Jeder Verkaufsbeleg kann mit Bezug",
+    ],
+}
 
 RE_FRAGE_NR = re.compile(r"^(\d+)\.\s*(.*)$", re.S)
 RE_HINWEIS = re.compile(
@@ -111,6 +126,15 @@ def main():
     ausgabe = []
     letzte_nr = 0
     for i, f in enumerate(fragen, start=1):
+        if f["nr"] in KORREKTUREN:
+            anfaenge = KORREKTUREN[f["nr"]]
+            treffer = [a for a in f["antworten"] if any(a["text"].startswith(x) for x in anfaenge)]
+            if len(treffer) == len(anfaenge):
+                for a in f["antworten"]:
+                    a["richtig"] = a in treffer
+                warnungen.append(f"Frage {f['nr']}: Lösungsschlüssel per KORREKTUREN gesetzt")
+            else:
+                warnungen.append(f"Frage {f['nr']}: Korrektur passt nicht mehr zu den Antworttexten – nicht angewendet")
         anz = sum(a["richtig"] for a in f["antworten"])
         bez = f"Frage {f['nr'] or '(ohne Nr.)'} (Excel-Zeile {f['_zeile']})"
         if len(f["antworten"]) < 2:
