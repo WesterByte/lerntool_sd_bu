@@ -1,0 +1,7118 @@
+{
+ "quelle": "KeyUser_SD_mit Auswertung 1.xlsx",
+ "erstellt": "2026-12-15",
+ "fragen": [
+  {
+   "id": 1,
+   "nr": 1,
+   "frage": "Welche Art von Daten stellt SAP HANA Core Data Services (CDS) für in SAP S/4HANA integrierte Analysefunktionen bereit?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Aggregierte Daten",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Live-Bewegungsdaten",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Zusammengefasste Daten",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Replizierte Bewegungsdaten",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 2,
+   "nr": 2,
+   "frage": "Welche Aussagen beschreiben zutreffend die Nutzung der Partnerrolle \"Warenempfänger\"?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "In einem Kundenstammsatz können mehrere Warenempfänger hinterlegt werden",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Im Kundenstamm können bis zu vier Warenempfänger gespeichert werden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Bei Aufträgen, die nur den Verkauf von Dienstleistungen beinhalten, ist kein Warenempfänger notwendig, da keine Lieferung erstellt wird.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Es ist nicht möglich, einen lieferrelevanten Auftrag ohne Warenempfänger anzulegen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 3,
+   "nr": 3,
+   "frage": "Eine Kundenauftragsposition über 100 Stück wird mit dem Wunschlieferdatum 15. Januar eingegeben. An diesem Datum ist kein Bestand zur Auslieferung verfügbar, aber 50 Stück können am 30. Januar und weitere 50 am 15. Februar ausgeliefert werden. Der Kunde akzeptiert diesen Liefervorschlag. Wie viele Einteilungen gibt es für die Position?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "drei",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "zwei",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "eine",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "vier",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 4,
+   "nr": 4,
+   "frage": "Der Eingang eine Kundenreklamation führt zur Erstellung einer Gutschriftsanforderung. Es wird allerdings entschieden, dass die Reklamation ungerechtfertigt ist. Wie wird das in der Gutschriftsanforderung dokumentiert?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die entsprechende Einzelposition wird gelöscht",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die Materialmenge in der Position wird auf null gesetzt.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Der Preis der Position wird auf null gesetzt.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Es wird ein passender Absagegrund eingegeben.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 5,
+   "nr": 5,
+   "frage": "Welche Aussagen beschreiben zutreffend die Rolle von Vertriebswegen und Sparten in SAP S/4HANA Sales?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das System kann so konfiguriert werden, dass Materialien aus mehreren Sparten in demselben Kundenauftrag verkauft werden können",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Zusätzlich zur Verkaufsorganisation werden ein Vertriebsweg und eine Sparte zur Erstellung eines Vertriebsbereichs benötigt.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ein Vertriebsweg stellt eine Familie oder Gruppierung von Materialien dar und wird im Materialstamm hinterlegt.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Vertriebswege können bei der differenzierten Preisfindung für verschiedene Marktsegmente keine Rolle spielen.",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Im System muss mindestens eine Sparte angelegt sein, damit Kunden Aufträge erstellt werden können.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 6,
+   "nr": 6,
+   "frage": "Für ein Material gestaltet sich die anfängliche Bestandssituation wie folgt: - Der verfügbare Werksbestand beträgt 100 Stück, - Die geplanten Wareneingänge aus zwei Bestellungen im laufenden Monat belaufen sich auf 50 und 60 Stück, - Der Bedarf aus Kunden Aufträgen im laufenden Monat beläuft sich auf 100, 40 und 50 Stück, - Sie geben einen Terminauftrag über 20 Stück ein, - Der Kunde wünscht Komplettlieferung des Artikels, sobald die erste Bestellung über 50 Stück bei Ihnen eingegangen ist. Welche der möglichen Reaktionen auf die geschilderte Situation sind korrekt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ausgehend vom Wunschlieferdatum des Kunden und unter Berücksichtigung aller geplanten Zugänge und Abgänge sowie der Versandterminierung bestimmt das System das frühestmögliche Datum für eine Komplettlieferung des Artikels. Dieses Datum liegt nach dem Eingang der zwei Bestellungen..",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Das System bestätigt die Lieferung der Gesamtmenge für das Wunschlieferdatum. Dies liegt daran, dass zum Zeitpunkt der Auftragserfassung die Differenz zwischen geplanten Zugängen von 210 und geplanten Abgängen von 190 eine verfügbaren ATP-Menge von 20 entspricht.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Durch Umschalten auf einen anderen Umfang der Verfügbarkeitsprüfung für den Kundenauftrag kann eine Komplettlieferung für das Wunschlieferdatum des Kunden bestätigt werden.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Die Komplettlieferung für den Kundenauftrag wäre vor Eingang der Bestellungen möglich, wenn die bestätigten Mengen für die vorhandenen Kunden Aufträge verringert würden, um dadurch Material verfügbar zu machen. Eine erneute Verfügbarkeitsprüfung könnte dann die überfällige Komplettlieferung vorziehen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 7,
+   "nr": 7,
+   "frage": "Welche Aussagen beschreiben die Verfügbarkeitsprüfung korrekt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Es ist nicht möglich, Q-Bestand (QI) in den Umfang einer Materialverfügbarkeitsprüfung für einen Kundenauftrag einzubeziehen.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Im Customizing legen Sie fest, welche Arten von Bestand, Zugängen und Abgängen bei der Verfügbarkeitsprüfung berücksichtigt werden sollen.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Der Umfang der Verfügbarkeitsprüfung wird durch die Eingabe im Feld \"Verfügbarkeitsprüfung\" beeinflusst, das sich im Materialstammsatz auf der Registerkarte Vertrieb: VerkOrg 1 befindet",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Der Umfang einer Verfügbarkeitsprüfung kann so angepasst werden, dass dabei die Wiederbeschaffungszeit (WBZ) für ein Material berücksichtigt wird.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 8,
+   "nr": 8,
+   "frage": "Welche der folgenden Aussagen beschreiben zutreffend die Nutzung von Fakturabelegen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ein Fakturabeleg dient als Datenquelle für die Finanzbuchhaltung (FiBu), damit z.B. Zahlungen bearbeitet werden können.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Mehrere Auslieferungen können in einem Fakturabeleg zusammengefasst werden, wenn sie in den Splitkriterien übereinstimmen.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ein Fakturabeleg hat drei Ebenen: Kopf, Position und Einteilung",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Ein Fakturabeleg ist eine Verkaufsbelegart",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 9,
+   "nr": 9,
+   "frage": "Nachdem Sie einen Fakturabeleg angelegt haben, stellen Sie fest, dass das System die falsche Zahlungsbedingungen ermittelt hat. Wie lassen sich die Zahlungsbedingungen korrigieren?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie können im Zuge des Zahlungslaufs in der Finanzbuchhaltung korrigiert werden",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Sie können im Kundenauftrag korrigiert werden, aber erst nachdem der Fakturabeleg storniert wurde.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sie können im Kundenstamm korrigiert werden, wodurch der Fakturabeleg automatisch aktualisiert wird.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Sie können im Fakturabeleg korrigiert werden, selbst wenn bereits die Übermittelung an die Buchhaltung erfolgt ist.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 10,
+   "nr": 10,
+   "frage": "Sie haben einen Kundenauftrag mit drei Positionen erfasst. Welche Auswirkungen hat es, wenn Sie wichtige Daten in einer dieser Auftragspositionen ändern?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Änderungen der Zahlungsbedingungen führen zu mehreren Fakturabelegen für den Auftrag",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Bei Änderungen der Versandstelle bestimmt das System das Auslieferwerk neu",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Bei Änderungen des Warenempfängers wird die betreffende Änderung automatisch in den Auftragskopf kopiert",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Werden Preise geändert, berechnet das System den Gesamtpreis des Kundenauftrags neu.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 11,
+   "nr": 11,
+   "frage": "Welche Aussagen beschreiben zutreffend die Nutzung eines Terminauftrags?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Bei einem Terminauftrag enthält jede Position ein Wunschlieferdatum. Aufgrund des Verfügbarkeitsprüfung kann das für den Kunden bestätigte Lieferdatum abweichen.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Der Verkauf von Dienstleistungen wird von Termin Aufträgen nicht unterstützt.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Termin Aufträge haben bei der Verfügbarkeitsprüfung eine höhere Priorität als andere Auftragsarten.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Bei der Auftragsbearbeitung geben Sie den Auftraggeber in den Terminauftrag ein.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 12,
+   "nr": 12,
+   "frage": "Welche Aussagen beschreiben die Verfügbarkeitsprüfung korrekt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Umfang einer Verfügbarkeitsprüfung kann so angepasst werden, dass dabei die Wiederbeschaffungszeit für ein Material berücksichtigt wird.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Die Verfügbarkeitsprüfung wird in der Regel vor der Durchführung der Versand- und Transportterminierung durchgeführt.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Es ist nicht möglich, Qualitätsprüfbestand (QI) in den Umfang einer Materialverfügbarkeitsprüfung für einen Kundenauftrag einzubeziehen.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Im Customizing legen Sie fest, welche Arten von Bestand, Zugängen und Abgängen bei der Verfügbarkeitsprüfung berücksichtigt werden sollen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 13,
+   "nr": 13,
+   "frage": "Welche Aufgabe hat der Buchungskreis?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Buchungskreis ist die Ebene, auf der die gesetzlich vorgeschriebene Finanzberichterstattung erfolgt.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Der Buchungskreis stellt eine juristische und selbstständig bilanzierende Einheit dar.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Der Buchungskreis ist für Verkaufs- und Vertriebsprozesse nicht relevant",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Der Buchungskreis wird auf Positionsebene in einem Kundenauftrag erfasst.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 14,
+   "nr": 14,
+   "frage": "Welchen der folgenden Elemente können in der Unternehmensstuktur Versandstellen zugeordnet werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Einer Kombination aus Werk und Lagerort",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "genau einem Buchungskreis",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "mehreren Vertriebswegen",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "mehreren Werken",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 15,
+   "nr": 15,
+   "frage": "Für welche Aufgaben eignet sich die SAP-App \"Erfüllung von Kundenaufträgen\"?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Zur Zuordnung eines Kundenauftrags zu einem anderen Vertriebsbereich",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Zur Überwachung von Fakturen",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Zur Bearbeitung der Zahlungsbedingungen in einem Kundenauftrag",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Zur Überwachung von Kunden Aufträgen in kritischen Phasen",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Zum Beheben von Fehlern bei Kunden Aufträgen, die für die Lieferung oder Fakturierung gesperrt sind",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 16,
+   "nr": 16,
+   "frage": "Welche Aussage beschreibt zutreffend die Nutzung von Vertriebsbereichen in Verkaufsbelegen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Jede Position in einem Kundenauftrag kann einem anderen Vertriebsbereich zugeordnet sein.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Beim Anlegen eines Kundenauftrags muss der Vertriebsbereich im Einstiegsbildschirm erfasst werden.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Jeder Verkaufsbeleg wird genau einem Vertriebsbereich zugeordnet, und diese Zuordnung kann nicht geändert werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Jeder Verkaufsbeleg wird genau einem Vertriebsbereich zugeordnet, und diese Zuordnung kann nachträglich geändert werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 17,
+   "nr": 17,
+   "frage": "Was passierte wenn Sie beim Anlegen eines Auftrags keinen Warenempfänger angeben?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Es wird davon ausgegangen, dass der Warenempfänger und der Auftraggeber identisch sind.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Der Warenempfänger muss bei der Erstellung der Auslieferung eingegeben werden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Der Warenempfänger wird aus dem Stammsatz des Auftraggebers ermittelt",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "der Auftrag kann nicht gespeichert werden",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 18,
+   "nr": 18,
+   "frage": "Was ist in SAP S/4HANA Sales der Beginn für die Lieferabwicklung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Buchen des Warenausgangs",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Anlegen der Auslieferung",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Kommissionierung",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Anlegen des Kundenauftrags",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 19,
+   "nr": 19,
+   "frage": "Welche Zeiten werden bei der Versandterminierung von der Versandstelle abgerufen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ladezeit",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Richtzeit",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Transportdispositionsvorlaufzeit",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Transitzeit",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 20,
+   "nr": 20,
+   "frage": "In welcher Sicht des Materialstammsatzes wird das Auslieferungswerk gepflegt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Vertrieb: allgm./Werk",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Vertrieb: VerkOrg1",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Grunddaten 1",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Vertriebstext",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 21,
+   "nr": 21,
+   "frage": "In der SAP-Fiori-App \"Material anzeigen\" können Sie die Sicht \"Vertrieb:VerkaufsorgDaten 2\" auswählen. Welche Daten werden in dieser Sicht angezeigt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Felder: Sparte und Basismengeneinheit",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die Felder: Verfügbarkeitsprüfung und Ladegruppe",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Felder: Materialpreisgruppe und Positionstypengruppe",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Die Felder: Auslieferungswerk und Steuerklassifikation",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 22,
+   "nr": 22,
+   "frage": "Welche Aussage zu Versandterminierung und Verfügbarkeitsprüfung ist richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das entscheidende Datum für die Verfügbarkeitsprüfung ist das Materialbereitstellungsdatum",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Die Verfügbarkeitsprüfung wird vor der Versandterminierung durchgeführt",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Anhand der Transitzeit berechnet das System das Ladedatum aus dem Wunschlieferdatum des Kunden",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Die Auslieferung muss immer am Materialbereitstellungsdatum erstellt werden",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 23,
+   "nr": 23,
+   "frage": "Welche der folgenden Aussagen beschreiben zutreffend die Erstellung von Fakturabelegen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "SAP S/4HANA ist so aufgebaut, dass bei der Erstellung von Fakturabelegen auch die Buchung des Warenausgangs erfolgt",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die Erstellung eines Fakturabelegs löst normalerweise die Erstellung eines Buchhaltungsbelegs in der Komponente \"Finanzwesen\" von SAP S/4HANA aus",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Beim Anlegen eines Standard-Fakturabelegs (z.B. Fakturaart F\") ist es in keinem Fall möglich, die Werte der Konditionen (Preise, Rabatte usw.) zu ändern. Stattdessen müssen solche Änderungen in dem zugrunde liegenden Auftrag vorgenommen werden.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Fakturabelege haben zwei Informationsebenen: Kopf und Position",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Es ist möglich, einen Fakturabeleg anzulegen, der sich auf mehrere Auslieferungen bezieht, sofern diese Lieferungen dieselben Werte für wichtige relevante Felder haben.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 24,
+   "nr": 24,
+   "frage": "Wenn Sie einen Kundenauftrag anlegen, wie können Sie sicherstellen, dass Sie die richtige Auftragsart verwenden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie können die Auftragsart als Standardwert im Fiori Launchpad hinterlegen.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Sie können sie in der Auftragserfassungs-App manuell eingeben",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sie können eine Standartauftragsart für die Verkaufsorganisation festlegen",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Sie können die erforderliche Auftragsart in den Stammsatz des Auftraggebers aufnehmen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 25,
+   "nr": 25,
+   "frage": "Sie geben einen Terminauftrag ein: - die Lieferung vom Werk 1000 (automatisch bestimmt) kann für das Wunschlieferdatum des Kunden nicht bestätigt werden. - Sie wissen, dass das Material auch in Werk 2000 verwaltet wird. - Zudem möchten Sie wissen, welche Faktoren bei der Verfügbarkeitsprüfung (Prüfumfang) berücksichtigt wurden. Welche Aussagen sind vor dem Hintergrund dieses Szenarios richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Selbst wenn sie das Bild (Keine Vorschläge) bereits verlassen haben, können Sie jederzeit dorthin zurückkehren, um das Ergebnis und den Umfang der Prüfung zu untersuchen.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Wenn die Verfügbarkeit eines Materials für den Wunschliefertermin nicht bestätigt werden kann, ist das nur erkennbar, wenn der Benutzer die Verfügbarkeitsprüfung manuell durchführt",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Wenn Sie eine Auftragsposition anlegen, erfolgt die Verfügbarkeitsprüfung automatisch. Allerdings kann die Prüfung auch jederzeit manuell wiederholt werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Bei der Auftragsbearbeitung können Sie das Werk 2000 manuell eingeben und die Verfügbarkeit in diesem Werk bestimmen.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Da im Werk 1000 kein Bestand zur Verfügung steht, prüft das System nur bei aktivem aATP automatisch die Verfügbarkeit im Werk 2000",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 26,
+   "nr": 26,
+   "frage": "Welche der folgenden Merkmale gehören zum Verkauf von Dienstleistungen in SAP S/4HANA?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Materialart NORM ist die angemessene Wahl für Dienstleistungen.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Es wird eine Auslieferung erstellt, allerdings nur zu Informationszwecken",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Es müssen verkaufsrelevante Daten für das Dienstleistungsmaterial gepflegt werden damit sie verkauft werden können.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Bei der Fakturierung wird auf den Kundenauftrag Bezug genommen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 27,
+   "nr": 27,
+   "frage": "Zu welchem Datum wird die Verfügbarkeit geprüft?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Auftragserstellungsdatum",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Materialbereitstellungsdatum",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ladedatum",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Erstellungsdatum der Auslieferung",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 28,
+   "nr": 28,
+   "frage": "Partnerrollen können in den Vertriebsbereichsdaten des Kunden hinterlegt werden. Welche der folgenden Partnerrollen sind für Verkaufsbelege obligatorisch?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ansprechpartner",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Vertriebsbeauftragter",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Regulierer",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Rechnungsempfänger",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Warenempfänger",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 29,
+   "nr": 29,
+   "frage": "Welche Auswirkungen hat es, wenn der Warenausgang für eine Auslieferung gebucht wird?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Warenausgangsbuchung aktualisiert die Liefermenge mit der kommissionierten Menge.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Im Anschluss an die Warenausgangsbuchung kann die Auslieferung als Basis für die Fakturierung dienen.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Warenausgangsbuchung aktualisiert den Bestand in der Bestandsführung",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Die Warenausgangsbuchung für eine Lieferung hat keine Auswirkung auf die Finanzbuchhaltung",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 30,
+   "nr": 30,
+   "frage": "Welches der folgenden Felder kann das System bei der Erfassung von Kunden Aufträgen entweder vom Auftraggeber oder vom Warenempfänger abrufen, je nach Customizing der Verkaufsbelegart?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Versandbedingung",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Zahlungsbedingung",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Auslieferungswerk",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Incoterms",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 31,
+   "nr": 31,
+   "frage": "Was zeigt der Belegfluss für einen Vertriebsprozess?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Er zeigt, wann der nächste Schritt in einem Vertriebsprozessablauf fällig ist.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Er zeigt den Gesamtstatus jedes Beleges im Belegfluss",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Er stellt für den ursprünglich ausgewählten Beleg eine Zusammenfassung der Folgebelege bereit.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Wenn Belege geändert wurden, zeigt er sämtliche Änderungsbelege",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 32,
+   "nr": 32,
+   "frage": "Anhand der Option \"Standardwerte\" im SAP Fiori Launchpad kann SAP S/4HANA automatisch Feldwerte vorschlagen, z. B. das Werk oder die Verkaufsorganisation. Welche Aussagen beschreiben zutreffend das Verhalten dieser Standardwerte?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ein Standardwert gilt nur für den Benutzer, der den Wert eingegeben hat.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Standardwerte helfen, Zeit zu sparen und die Anzahl falscher Eingaben zu verringern.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Standardwerte sind nur gültig, bis sich der Benutzer abmeldet, und müssen nach jeder Anmeldung neu eingegeben werden.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Ein Standardwert kann später nicht mehr geändert werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 33,
+   "nr": 33,
+   "frage": "Welche Aussagen beschreiben die Nutzung von Verkaufsbelegen, wenn physische Materialien an den Kunden versendet werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Vertriebsbereich für einen Verkaufsbeleg ist im Belegkopf zu finden.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Der Vertriebsbereich im Verkaufsbeleg kann bis zur Fakturierung geändert werden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Jede Position in einem Verkaufsbeleg kann einen anderen Auftraggeber haben.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Bestätigte Liefermengen werden in den Verkaufsbelegeinteilungen gespeichert.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 34,
+   "nr": 34,
+   "frage": "Wenn ein Kundenauftrag angelegt wird, bestimmt das System automatisch das richtige Auslieferungswerk. Welche Stammdatenbereiche überprüft es zu diesem Zweck?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kundenstamm des Auftraggebers",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Materialstamm",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Positionsvorschlag",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Kunden-Material-Infostammsatz",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Kundenstamm des Warenempfängers",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 35,
+   "nr": 35,
+   "frage": "Beim Anlegen eines Auftrags geben Sie Auftragsart TA, Verkaufsorganisation 1010, Vertriebsweg 10 und Sparte 01 ein. Welche der folgenden Aussagen ist richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Beim Customizing können Sie festlegen, dass beim Anlegen des Auftrags nur Materialien mit der Sparte 01 bestellt werden dürfen.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Der Auftrag kann nur erstellt werden, wenn Sie auch das Verkaufsbüro und die Verkäufergruppe eingeben.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Beim spartenübergreifenden Szenario muss die Sparte in jeder Auftragsposition mit der Sparte im Vertriebsbereich identisch sein.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Verkaufsorganisation, Vertriebsweg und Sparte sind Pflichtangaben auf dem Einstiegsbild.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 36,
+   "nr": 36,
+   "frage": "Wie funktioniert die Unvollständigkeitsprüfung in SAP S/4HANA Sales?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Eine Unvollständigkeitsprüfung wird nur bei Kunden Aufträgen durchgeführt",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Das Unvollständigkeitsprotokoll kann nur beim Speichern des Beleges ausgeführt werden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Werden die zugrundeliegenden Stammdaten nicht korrigiert, müssen die fehlerhaften Daten bei jeder Erstellung eines Verkaufsbelegs manuell eingegeben werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Sie legen im Customizing fest, welche Felder in die Unvollständigkeitsprüfung einbezogen werden.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 37,
+   "nr": 37,
+   "frage": "Ihre Firma hat zwei Verkaufsorganisationen: V100 und V200. Beide Verkaufsorganisationen möchten an den selben Kunden verkaufen. Allerdings hat sich Verkaufsorganisation V200 mit dem Kunden auf andere Incoterms und Zahlungsbedingungen geeinigt als Verkaufsorganisation V100. Wie kann SAP S/4HANA Sales diese Anforderung unterstützen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Durch die Festlegung unterschiedlicher Incoterms für unterschiedliche Buchungskreise im Kundenstamm",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Durch die Festlegung unterschiedlicher Incoterms für unterschiedliche Auslieferungswerke",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Durch die Festlegung unterschiedlicher Zahlungsbedingungen für unterschiedliche Vertriebsbereiche im Kundenstamm",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Durch die Festlegung unterschiedlicher Incoterms für unterschiedliche Vertriebsbereiche im Kundenstamm",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 38,
+   "nr": 38,
+   "frage": "Für die Geschäftspartnerpflege ist der Kundenstamm in allgemeine Daten, Vertriebsbereichsdaten und Buchungkreisdaten unterteilt. Innerhalb dieser Bereiche sind die Daten auf verschiedenen Registerkarten gruppiert. Welche der folgenden Registerkarten sind Teil der Vertriebsbereichsdaten des Kundenstamms?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Partnerrollen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Versand",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Faktura",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Abladestellen",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Exportdaten",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 39,
+   "nr": 39,
+   "frage": "Ein Kunde hat Waren zurückgeschickt weil sie beschädigt sind. Sie haben die Rücksendung mithilfe eines Retourenauftrags und einer Retourenanlieferung bearbeitet. Welche Folgeaktionen stehen je nach Präferenz des Kunden zur Verfügung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie müssen dem Kunden eine kostenlose Ersatzlieferung zukommen lassen indem Sie eine kostenlose Nachlieferung mit Bezug auf den ursprünglichen Kundenauftrag erstellen.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Sie können dem Kunden den Kaufpreis erstatten, indem Sie eine Gutschriftanforderung mit Bezug auf den Retoureauftrag erstellen.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Sie können dem Kunden den Kaufpreis erstatten, indem Sie eine Gutschrift mit Bezug auf den Retoureauftrag erstellen.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Sie können dem Kunden eine kostenlose Ersatzlieferung zukommen lassen, indem Sie eine kostenlose Nachlieferung mit Bezug auf den Retoureauftrag erstellen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 40,
+   "nr": 40,
+   "frage": "Welche Aussagen beschreiben zutreffend die Erstellung von Auslieferungen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kunden Aufträge, die in eine Auslieferung zusammengeführt werden sollen, müssen das selbe Werk haben.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Auslieferungen können automatisch erstellt werden, z. B. von einem Hintergrundjob.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Generell ist es möglich, für einen Kundenauftrag mehrere Auslieferungen zu erstellen.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Sämtliche Positionen eines Kundenauftrags müssen in eine einzelne Auslieferung kopiert werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 41,
+   "nr": 41,
+   "frage": "Sie erstellen einen Kundenauftrag für Kunde 12345 und 50 Stück des Materials HAWA-0815. Anhand der Verfügbarkeitsprüfung sehen Sie, dass die Lieferung nicht für das Wunschlieferdatum bestätigt werden kann. Welche Faktoren könnten bei der Ermittlung dieses Ergebnisses im Prüfumfang berücksichtigt worden sein?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Materialbestände in alternativen Auslieferungswerken",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Reservierungen von der Materialwirtschaft",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Lieferpriorität des Kunden",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Zukünftige Wareneingänge aus Bestellungen",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 42,
+   "nr": 42,
+   "frage": "Welche Aussagen beschreiben zutreffend die Nutzung von Anfragen und Angeboten in SAP S/4HANA Sales?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Menge einer Angebotsposition muss in die nachfolgenden Kundenaufträge immer vollständig übernommen werden.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Wenn Sie die Standardeinstellungen im Customizing verwenden, werden Anfragepositionen durch den ersten Bezug erledigt.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Offene Angebotspositionen können durch Eingabe eines Absagegrunds / Ablehnungsgrunds erledigt werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Bevor ein Angebot erstellt werden kann, muss eine zugehörige Anfrage angelegt worden sein.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 43,
+   "nr": 43,
+   "frage": "Welche Aussage beschreibt zutreffend die Bearbeitung der Auslieferung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Auftragspositionen mit unterschiedlichen Incoterms können in eine einzelne Auslieferung zusammengefasst werden.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Jede Position einer Auslieferung kann von einer anderen Versandstelle bearbeitet werden.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Versandstelle in einer Auslieferung wird mithilfe der Versandstellenfindung bestimmt.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Jede Auslieferung wird genau einer Route zugeordnet.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 44,
+   "nr": 44,
+   "frage": "Welche der folgenden Werte in einem Kundenauftrag werden anhand von Konditionssätzen bestimmt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Fracht",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Preis",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Rabatt",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Versandbedingungen",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Volumen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 45,
+   "nr": 45,
+   "frage": "Betrachten Sie folgendes Szenario: - ein Kunde hat 10 Stück des Materials HAWA-0815 bestellt. - Die Lieferung wurde bearbeitet, und der Kunde hat die Rechnung bezahlt. - Anschließend beanstandet der Kunde, dass ein Teil mangelhaft gewesen sei. - Sie haben sich darauf geeinigt, das der Kunde das mangelhafte Material behalten kann. Was müssen Sie in SAP S/4HANA tun, um den Preis für die Mangelhafte Ware gutzuschreiben?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Legen Sie eine Gutschrift an",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Legen Sie eine Retoure an",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Legen Sie eine Gutschriftanforderung an.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Buchen Sie einen Wareneingang",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 46,
+   "nr": 46,
+   "frage": "Welche Aussage beschreibt zutreffend die Nutzung von Verkaufs- und Lieferbelegen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Es ist möglich, aus einem Verkaufsbeleg mehrere Lieferbelege zu erstellen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Es ist nicht möglich, Positionen aus mehreren Verkaufsbelegen in einem Auslieferungsbeleg zusammen zu fassen.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Sowohl Verkaufs- als auch Auslieferbelege verfügen über eine Struktur mit 3 Ebenen: Kopf, Position und Einteilung.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Jede Position in einem Verkaufsbeleg entspricht immer genau einer Position in einem Lieferbeleg.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 47,
+   "nr": 47,
+   "frage": "Sie kopieren die Materialstammdaten des vorhandenen Materials HAWA-0815, um eine neues Material MAT-0816 anzulegen. Dann stellen Sie fest, dass nur ein Teil der Daten in den neuen Materialstamm kopiert wurde. Aus welchen Gründen ist das wahrscheinlich geschehen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Bei der Auswahl der Sichten haben Sie nur einen Teil der zu kopierenden Sichten Ausgewählt.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Sie können nur die Grunddaten eines Materialstamms kopieren, um ein neues Material anzulegen, andere Sichten müssen manuell gepflegt werden.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Sie haben nicht die vollständigen Organisationsebenen der Referenzmaterials angegeben.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Die Nummer für das neue Material wird extern vergeben und verhindert, dass Daten kopiert werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 48,
+   "nr": 48,
+   "frage": "Was sind in der Unternehmensstuktur zulässige Zuordnungen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Einem Buchungskreis können mehrere Verkaufsorganisationen zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Eine Verkaufsorganisation kann nur einem Buchungskreis zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Eine Verkaufsorganisation kann maximal einem Vertriebsweg zugeordnet werden.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Eine Verkaufsorganisation kann nur einem Vertriebsbereich zugeordnet werden.",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Eine Kombination aus Verkaufsorganisation und Vertriebsweg kann mehreren Werken zugeordnet werden.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 49,
+   "nr": 49,
+   "frage": "In der Bestandsübersicht wird die Bestandsmenge angezeigt. Auf welcher EBENE der Unternehmensstruktur zeigt SAP Bestandsführung (IM) die Bestandsmenge an?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Lagerortebene",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Lagerebene",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Lagertypenebene",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Lagerplatzebene",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 50,
+   "nr": 50,
+   "frage": "Was ist ein Merkmal des Vertriebsprozesses in SAP S/4HANA?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Vertriebsprozess beginnt immer mit der Erfassung eines Kundenauftrags",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "einzelne Geschäftsvorfälle in SAP S/4HANA Sales werden in einer Abfolge miteinander verknüpfter Belege festgehalten.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Der Vertriebsprozess umfasst die Bereiche Verkaufs-, Versand- und Rechnungsprüfung.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Der Vertriebsprozess endet in der Regel mit der Erstellung einer Auslieferung.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 51,
+   "nr": 51,
+   "frage": "In SAP S/4HANA liegt eine Anfrage vor. Dem Belegfluss zufolge hat sie den Bearbeitungsstatus \"Erledigt\". Welche der folgenden Aktionen hat diesen Status festgelegt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Erstellung der Anfrage",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Erstellung eines separaten Angebots für den selben Kunden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Erstellung eines Angebots mit Bezug auf die Anfrage",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Die Anfrage bleibt bis nach ihrem \"Gültig bis\" Datum unreferenziert.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 52,
+   "nr": 52,
+   "frage": "Welcher der folgenden Prozessabläufe beschreibt einen Standardprozess in SAP S/4HANA Sales?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Presales-Aktivitäten -> Auftragsbearbeitung -> Versand -> Fakturierung -> Kundenzahlung",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Bestandsführung -> Lieferung -> Verkaufsbearbeitung -> Fakturierung -> Auftragsbearbeitung",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Bestandsführung -> Presales-Aktivitäten -> Auftagsbearbeitung -> Fakturierung -> Versand",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Presales-Aktivitäten -> Auftragsbearbeitung -> Kundenzahlung -> Lieferung -> Bestandsführung",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 53,
+   "nr": 53,
+   "frage": "Es wird ein Kunden-Material-Informationssatz für Kunde 12345 und HAWA-0815 angelegt. Die Materialnummer des Kunden wird zusammen mit anderen Informationen eingegeben. Inwiefern beeinflusst dieser neu angelegte Stammsatz die Erfassung von Kundenaufträgen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Kunden-Material-Informationssatz enthält eine Vielzahl von Daten, die speziell für diese Kombination aus Kunde und Material zutreffen. Bei der Auftragserfassung überscheiben diese Daten die entsprechenden Informationen aus dem Kundenstamm und/oder dem Materialstamm.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Wenn ein Auftrag für den Auftraggeber 12345 erfasst wird, lässt sich bei der Eingabe der Kundenauftragsposition anhand der Materialnummer des Kunden das Material HAWA-0815 finden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Im Materialstammsatz sind die Kerndaten hinterlegt. für dieses Material wird ein separater Satz an Materialdaten im Kunden-Material-Informationssatz hiterlegt. Beide Datensätze werden bei der Auftragserfassung abgerufen.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Im Kundenstammsatz sind die Kerndaten des Kunden 12345 hinterlegt. für diesen Kunden wird ein separater Satz an Kundendaten im Kunden-Material-Informationssatz hinterlegt. Beide Datensätze werden bei der Auftragserfassung abgerufen.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 54,
+   "nr": 54,
+   "frage": "Welchem Zweck dient der Belegfluss?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Damit lassen sich Folgebelege direkt erstellen",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Damit lässt sich der Vertriebsprozess überwachen.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Damit kann jeder Beleg per Doppelklick angezeigt werden.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Damit wird die Historie der Folgebelege angezeigt.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 55,
+   "nr": 55,
+   "frage": "Welche Aussage beschreibt zutreffend die Zuordnung eines Werkes in der Unternehmensstruktur?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ein Werk darf nur einer Versandstelle zugeordnet werden",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Ein Werk kann mehreren Buchungskreisen zugeordnet werden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Ein Werk kann mehreren Kombinationen aus Verkaufsorganisationen und Vertriebswegen zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "In SAP S/4HANA Sales wird ein Werk keinen anderen Organisationseinheiten zugeordnet",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 56,
+   "nr": 56,
+   "frage": "Welche der folgenden Aspekte sind Merkmale des SAP Fiori Launchpad?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie können Standardwerte für wichtige Felder in APP eingeben, z. B. Verkaufsorganisation, Vertriebsweg und Sparte.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Es ist nicht möglich, die Namen vorhandener Kachelgruppen zu ändern",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Jede Geschäftsanwendung wird mit einer Kachel dargestellt. Benutzer können Kacheln gruppieren, neu anordnen und entfernen.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Das SAP Fiori Launchpad stellt die Kachelkataloge bereit, die alle für den Benutzer verfügbaren Kacheln enthalten.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Sie müssen eine transaktionale APP zur Überwachung und Analyse komplexer Themen verwenden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 57,
+   "nr": 57,
+   "frage": "Welche Aussagen beschreiben zutreffend die Erstellung eines Kundenangebots?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Bei der Erstellung eines Kundenangebots mit Bezug auf einen anderen Beleg können Sie einzelne Positionen des Referenzbelegs ein- oder ausschließen sowie bei jeder Position die aus dem Referenzbeleg zu übernehmende Menge ändern.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Wenn bei der Erstellung eines Kundenangebots kein Vertriebsbereich eingegeben wird, kann dieser anhand der Stammdaten des Auftraggebers bestimmt werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sie können ein Kundenangebot mit Bezug auf ein anderes Kundenangebot erstellen, sofern die entsprechende Kopiersteuerung eingerichtet ist.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Wenn kundenindividuelle Preisvereinbarungen vorliegen, müssen die Preise bei der Erstellung eines Angebots für den betreffenden Kunden immer manuell eingegeben werden.",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Bei der Erstellung mithilfe einer Vorlage kann nur auf andere Angebote Bezug genommen werden, Es ist nicht möglich, auf andere Belegarten Bezug zu nehmen.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 58,
+   "nr": 58,
+   "frage": "Welche Aussagen beschreiben zutreffend die Nutzung von Partnerrollen bei der Kundenauftragserfassung (Kundenauftragsabwicklung)?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "kostenlose Aufträge enthalten keinen Rechnungsempfänger, da keine Rechnung benötigt wird",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Warenempfänger, Rechnungsempfänger und Regulierer können aus dem Auftraggeberstamm ermittelt werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Der Auftraggeber kann im Kundenauftrag sowohl im Auftragskopf als auch auf Positionsebene gepflegt werden.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Wenn in einem Kundenstammsatz mehrere Warenempfänger hinterlegt sind, wird bei Erfassung eines Auftrags für den betreffenden Kunden ein Dialogfenster geöffnet und der Benutzer aufgefordert, einen Warenempfänger auszuwählen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 59,
+   "nr": 59,
+   "frage": "Die Organisationsstruktur Ihres Unternehmens verwendet zwei Buchungskreise mit vier Verkaufsorganisationen in einem Mandanten eines SAP-Systems. Sie möchten einen Geschäftspartnerstammsatz zur Verwendung in gesamten Unternehmen anlegen. Wie oft müssen Sie die allgemeinen Daten des Geschäftspartners pflegen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "achtmal",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "einmal",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "zweimal",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "viermal",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 60,
+   "nr": 60,
+   "frage": "Wie lautet die Abkürzung für die \"SAP User Experience\"?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "UX",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "GUI",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "UI",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "SUE",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 61,
+   "nr": 61,
+   "frage": "Auf wenn ist die neue UX ausgerichtet?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Benutzer",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Kunde",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Lieferant",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Geschäftspartner",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 62,
+   "nr": 62,
+   "frage": "Welche Benutzertypen in S4/HANA gibt es?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Gelegenheitsbenutzer",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Experte",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Entwickler",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Administrator",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Programmierer",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 63,
+   "nr": 63,
+   "frage": "Nennen Sie 3 der Säulen auf denen das Modell der SAP Fiori User Experience basiert:",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Rollenbasiert",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Einfach",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Einheitlich",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Mehrheitlich",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Mandantenbasiert",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 64,
+   "nr": 64,
+   "frage": "Welche Arten von Apps gibt es in SAP Fiori?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Transaktional",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Infoblätter",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Analytisch",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Benutzerfreundlich",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 65,
+   "nr": 65,
+   "frage": "Ein Benutzer kann die Startseite von SAP Fiori Launchpad standardmäßig personalisieren.",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Nur nachdem Funktion zum Personalisieren der Startseite in der Launchpad-Konfiguration aktiviert wurde.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Jeder Benutzer, immer, jederzeit",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 66,
+   "nr": 66,
+   "frage": "Welche der folgenden Aussagen beschreibt die Verwendung von Organisationseinheiten durch SAP S/4HANA Sales?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "SAP S/4HANA Sales verwendet eine Kombination aus eigenen Organisationseinheiten und anderer Bereiche des Systems.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "SAP S/4HANA Sales hat keine eigenen Organisationseinheiten. Es werden nur allgemeine Organisationseinheiten verwendet.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "SAP S/4HANA Sales verwendet nur eigene Organisationseinheiten.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 67,
+   "nr": 67,
+   "frage": "Welche der folgenden Aussagen zur Organisationseinheit \"Verkaufsorganisation'' sind korrekt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ein Buchungskreis kann mehreren Verkaufsorganisationen zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Eine Verkaufsorganisation kann maximal einem Vertriebsweg zugeordnet werden.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Eine Verkaufsorganisation kann genau einem Buchungskreis zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Eine Kombination aus Verkaufsorganisation und Vertriebsweg kann mehreren Werken zugeordnet werden.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 68,
+   "nr": 68,
+   "frage": "Welche Aussagen zu Versandstellen, Werken und Lagerorten sind korrekt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ein Lagerort bezeichnet immer einen physischen Standort innerhalb des Lagers.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die Existenz eines Werks ist Voraussetzung für die physische Abwicklung von Auslieferungen in SAP S/4HANA.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Versandstelle ist die Organisationseinheit in SAP S/4HANA, die für die Abwicklung von Auslieferungen verantwortlich ist.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Eine Versandstelle kann nur einem einzelnen Werk zugeordnet werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 69,
+   "nr": 69,
+   "frage": "Aus welchen Organisationseinheiten besteht der Vertriebsbereich?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Vertriebsweg",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Verkaufsorganisation",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sparte",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Versandstelle",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Auslieferungswerk",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 70,
+   "nr": 70,
+   "frage": "Welche Aufgaben hat der Vertriebsweg?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Zuständigkeiten regeln",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Preise flexibel gestalten",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Vertriebsstatistiken differenzieren",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Vertrieb von Waren und Dienstleistungen",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Aushandeln von Verkaufskonditionen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 71,
+   "nr": 71,
+   "frage": "Was sind Presales- (Vorverkaufs-) Aktivitäten?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Mailing-Aktionen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Anfragen",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Angebot",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Auftrag",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Lieferung",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 72,
+   "nr": 72,
+   "frage": "Welche Informationen sind in Kundenaufträgen enthalten?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Informationen zum Kunden und den Materialien",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Informationen zu Lieferterminen und Liefermengen",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Informationen zur Versandabwicklung",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Informationen zur Fakturierung",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Informationen zum Lieferanten und Dienstleistungen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 73,
+   "nr": 73,
+   "frage": "Die Auslieferung steuert, unterstützt und überwacht folgende Prozessschritte.",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kommissionieren",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Verpacken",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Transportplanung",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Buchen des Warenausgangs",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Buchen des Wareneingangs",
+     "richtig": false
+    },
+    {
+     "id": "F",
+     "text": "Beschaffen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 74,
+   "nr": 74,
+   "frage": "Die Versandabwicklung unterstützt folgendes:",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Anlegen von Auslieferungen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Kommissionieren",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Verpacken",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Buchen des Warenausgangs",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Buchen des Wareneingangs",
+     "richtig": false
+    },
+    {
+     "id": "F",
+     "text": "Fakturieren",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 75,
+   "nr": 75,
+   "frage": "Was unterstützt die Fakturierung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Anlegen von Rechnungen für Waren und Dienstleistungen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Anlegen von Gut- und Lastschriften",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Stornieren zuvor gebuchter Fakturen",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Automatisches Weiterleiten von Fakturadaten an das Rechnungswesen",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Anlegen von Aufträgen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 76,
+   "nr": 76,
+   "frage": "Nennen Sie die richtige Reihenfolge im Prozessablauf.",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Standartauftrag->Lieferung->Faktura->Buchhaltungsbeleg",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Faktura->Lieferung->Standartauftrag->Buchhaltungsbeleg",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Faktura->Lieferung->Buchhaltungsbeleg->Standartauftrag",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Standartauftrag->Lieferung->Buchhaltungsbeleg->Faktura",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 77,
+   "nr": 77,
+   "frage": "Welche der folgenden Aussagen sind richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Mehrere Angebote können zu einem Auftrag zusammengeführt werden",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Ein Angebot kann nur zu einem Auftrag führen.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Sie können mehrere Aufträge zu einer Lieferung zusammenfassen.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Ein Auftrag kann zu mehreren Lieferungen führen.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Der Lieferbeleg hat genauso wie der Auftrag die drei Ebenen Kopf, Position und Einteilungen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 78,
+   "nr": 78,
+   "frage": "Sie möchten einen Standardwert für das Eingabefeld 'Verkaufsorganisation' festlegen, damit der betreffende Wert in jeder SAP-Fiori-App, die das Eingabefeld enthält, automatisch gesetzt wird. Wie gehen Sie vor?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Klicken Sie auf der Startseite auf das Benutzersymbol, und wählen Sie \"Einstellungen\" und dann \"Standardwerte\".",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Klicken Sie auf der Startseite auf das Benutzersymbol, und wählen Sie \"Einstellungen\" und dann \"Benutzerprofile\".",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Klicken Sie auf der Startseite auf das Benutzersymbol, und wählen Sie \"Häufig verwendet\".",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Klicken Sie im Einstiegsbild mit der rechten Maustaste auf das gewünschte Feld, wählen Sie \"Eingabemöglichkeiten\" und dann einen Eintrag aus der Liste.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 79,
+   "nr": 79,
+   "frage": "Aus welchen Ebenen besteht ein Verkaufsbeleg?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kopfebene",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Positionsebene",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Einteilungsebene",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Positionsdetailebene",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Zubehörebene",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 80,
+   "nr": 80,
+   "frage": "Was sind Daten auf Kopfebene?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Belegnummer",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Auftragsgeber",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Materialnummer",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Liefereinteilungen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 81,
+   "nr": 81,
+   "frage": "Ein Verkaufsbeleg besteht aus:",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "einem Kopf und einer Position",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "einem Kopf und mehreren Positionen",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "mehreren Köpfen und nur einer Position",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "einem Kopf und immer mehreren Positionen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 82,
+   "nr": 82,
+   "frage": "Wie reagiert das System, wenn Sie einen Auftrag anlegen, aber im Einstiegsbild KEINEN Vertriebsbereich abgeben?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das System erstellt einen Auftrag ohne Organisationsdaten.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Der Vertriebsbereich wird automatisch anhand des Auftraggebers ermittelt",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Das System gibt eine Fehlermeldung aus, da der Vertriebsbereich eine Pflichtangabe ist.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Das System verwendet den Vertriebsbereich des zuletzt angelegten Auftrags.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 83,
+   "nr": 83,
+   "frage": "Aus welchen Ebenen besteht ein Lieferbeleg?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kopfebene",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Positionseben",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Einteilungsebene",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Zusatzdatenebene",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 84,
+   "nr": 84,
+   "frage": "Damit mehrere Positionen aus mehreren Aufträgen zu einer Auslieferung zusammengeführt werden können, müssen bestimmte Kriterien übereinstimmen. Welche sind das?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Versandstelle",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Fälligkeitsdatum",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Anlieferadresse",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "gleiches Auftragsdatum",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "gleiches Material",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 85,
+   "nr": 85,
+   "frage": "Der Inhalt welcher der folgenden Felder muss identisch sein, damit Kundenaufträge in dieselbe Lieferung zusammengefasst werden können?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Zahlungsbedingungen",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Warenempfänger",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Werk",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Versandstelle",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Route",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 86,
+   "nr": 86,
+   "frage": "Welche Auswirkung hat es, einen Warenausgang zu buchen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Lieferbedarf wird in der Disposition aktualisiert.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Der Bestand wird in der Bestandsführung aktualisiert.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Er wird nie ein Buchhaltungsbeleg erstellt.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Der Status der Auslieferung wird im Belegfluß auf erledigt gesetzt.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 87,
+   "nr": 87,
+   "frage": "Welche Auswirkungen hat es, einen Warenausgang zu buchen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Lieferbedarfe in der Disposition sind nicht betroffen",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Eine Wertänderung wird in den Bestandskonten für die Materialbuchhaltung gebucht.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Bestandsmenge in der Bestandsführung wird aktualisiert.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Der Fakturavorrat wird aktualisiert, und der Kundenauftrag kann nun fakturiert werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 88,
+   "nr": 88,
+   "frage": "Welche Aussage trifft auf den Vertriebsprozess in SAP S/4HANA zu?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "In der Bestandsführung wird der Bestand bei der Erstellung eines Fakturabelegs aktualisiert",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "In SAP S/4HANA werden Kundenaufträge in Form von Auslieferungen erfasst",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Für eine Kundenauftragsposition können mehrere Auslieferungen erstellt werden",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Anforderungen aus dem Kundenauftrag werden an SAP Extended Warehouse Management (EWM) übertragen.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 89,
+   "nr": 89,
+   "frage": "Welche Konten werden bei der Warenausgangsbuchung im Standard gebucht?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Bestandskonten",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Finanzbuchhaltungskonten",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Bankkonten",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Lieferantenkonten",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 90,
+   "nr": 90,
+   "frage": "Welche Auswirkung hat die Warenausgangsbuchung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Bestand und Bedarfe werden aktualisiert",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Bewerteter Bestand wird fortgeschrieben",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Kostenrechnungsbelege werden angelegt",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Fakturavorrat wird aufgebaut",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Statusänderung in allen zugehörigen Belegen",
+     "richtig": true
+    },
+    {
+     "id": "F",
+     "text": "Anlieferungen werden aktualisiert",
+     "richtig": false
+    },
+    {
+     "id": "G",
+     "text": "Anfragen werden aktualisiert",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 5
+  },
+  {
+   "id": 91,
+   "nr": 91,
+   "frage": "Abgesehen vom Material, aus welchen Quellen kann das Auslieferungswerk einer Auftragsposition automatisch bestimmt werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kunden-Material-Informationssatz und Auftraggeber",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Positionsvorschlag und Warenempfänger",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Auftraggeber und Warenempfänger",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Kunden-Material-Informationssatz und Warenempfänger",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 92,
+   "nr": 92,
+   "frage": "Wählen Sie die korrekten Antworten:",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Rechnungen können mit Bezug zu Aufträgen oder Auslieferungen angelegt werden.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Eine Auslieferung kann zu mehreren Fakturen (Teilfakturierung) führen.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Für jede Auslieferung muss zu eine eigene Faktura angelegt werden.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Die Verbindung zwischen einem Geschäftspartner und verschiedenen Komponenten wird durch ein Rollenkonzept erzielt.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 93,
+   "nr": 93,
+   "frage": "Das System kann mehrere Vorgängerbelege (z.B. Auslieferungen) in einer Faktura zusammenfassen, sofern diese Belege bei grundlegenden Merkmalen gleich ausgeprägt sind, wie bei folgenden:",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Regulierer",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Fakturadatum",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Empfangsland",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Auftraggeber",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Warenempfänger",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 94,
+   "nr": 94,
+   "frage": "Welche der folgenden Aussagen sind richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Eine Geschäftspartnerrolle entspricht einem Geschäftskontext, in dem ein Geschäftspartner auftreten kann.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Allgemeine Daten sind für den Vertrieb und die Buchhaltung relevant. Sie gelten für alle Organisationseinheiten innerhalb eines Mandanten.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Alle Preise in einem Verkaufsbeleg müssen manuell eingegeben werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 95,
+   "nr": 95,
+   "frage": "Bei der Erfassung eines Kundenauftrags müssen einige Felder manuell eingegeben werden, doch die meisten Daten werden automatisch ermittelt. Aus welchen Quellen können diese Daten automatisch abgerufen werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Einkaufsinfosatz",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Materialstamm",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Konditionsstamm",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Vorgängerbeleg",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Lieferantenstamm",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 96,
+   "nr": 96,
+   "frage": "Eine Faktura besteht aus folgenden Ebenen:",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kopfebene",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Positionseben",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Einteilungsebene",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Zusatzdatenebene",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 97,
+   "nr": 97,
+   "frage": "Was erfolgt beim Sichern der Faktura?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Status wird in allen zugehörigen Verkaufs-, Liefer- und Fakturabelegen aktualisiert",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Das Kreditlimit des Kunden wird aktualisiert",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Menge in der Bestandsführung und der Lieferbedarf in der Disposition werden aktualisiert",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 98,
+   "nr": 98,
+   "frage": "Welche Auswirkung hat das Sichern einer Faktura?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Buchhaltungsbeleg wird erzeugt",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Beleg für die Ergebnis- und Marksegmentrechnung werden angelegt",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Kreditkonto des Kunden wird fortgeschrieben",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Status der Kundenaufträge und Auslieferungen werden fortgeschrieben",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Bestand und Bedarfe werden aktualisiert",
+     "richtig": false
+    },
+    {
+     "id": "F",
+     "text": "Bewerteter Bestand wird fortgeschrieben",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 99,
+   "nr": 99,
+   "frage": "Was können Datenquellen für Verkaufsbelege sein?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Geschäftspartner-Stammdaten",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Materialstammdaten",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Kunden-Material-Informationen",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Konditionsstammdaten",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Nachrichtenstammdaten",
+     "richtig": true
+    },
+    {
+     "id": "F",
+     "text": "Steuerungstabellen",
+     "richtig": true
+    },
+    {
+     "id": "G",
+     "text": "Anfragestammdaten",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 6
+  },
+  {
+   "id": 100,
+   "nr": 100,
+   "frage": "Welche Geschäftspartnertypen gibt es?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Person",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Organisation",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Gruppe",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Paare",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Unternehmen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 101,
+   "nr": 101,
+   "frage": "Sie haben einen Kundenauftrag mit drei Positionen angelegt. Sie möchten jetzt die detaillierte Preisfindung für die erste dieser Positionen einsehen. Wie gehen sie vor?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Wechseln Sie zur ersten Position und wählen Sie die Registerkarte Fakturabeleg.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Wechseln Sie zur ersten Position und wählen Sie die Registerkarte Konditionen.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Wechseln Sie zur SAP-Fiori-App Kostenanalyseblatt.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Wechseln Sie zum Auftragskopf, wählen Sie die Registerkarte Konditionen und führen Sie einen Drilldown auf die erste Position durch.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 102,
+   "nr": 102,
+   "frage": "Zum Customizing von Verkaufsbelegarten gehören Parameter, mit deren Hilfe zwischen spartenbezogener und spartenübergreifender Verkaufsabwicklung gewählt werden kann. Was ist mithilfe dieser Parameter möglich?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie können verhindern, dass Materialien mit einer Sparte, die sich von der Sparte im Auftragskopf unterscheidet, in den Kundenauftrag aufgenommen werden.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Sie können sicherstellen, dass die Sparte aus dem Belegkopf stets in alle Positionen des Kundenauftrags kopiert wird.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sie können festlegen, dass die Sparte in der Auftragsposition aus dem Kunden-Material-Informationssatz kopiert wird.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Sie können einen Unterschied zwischen den Sparten im Auftragskopf und in der Position mit einer Fehlermeldung zurückweisen, die Benutzer ggf. überschreiben können.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 103,
+   "nr": 103,
+   "frage": "In welche Kategorien sind die Geschäftspartnerstammdaten des Debitoren/Kunden unterteilt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Allgemeine Daten",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Vertriebsbereichsdaten",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Buchungskreisdaten",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Einkaufsorganisationsdaten",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Mandantendaten",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 104,
+   "nr": 104,
+   "frage": "Wenn Sie einen vorhandenen Stammsatz verwenden möchten, z. B. für den Auftraggeber, welche Hilfe steht in SAP S/4HANA für die Suche nach korrekten Daten zur Verfügung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Setzen Sie den Cursor in das relevante Feld. Drücken Sie dann F4 und das System zeigt die Suchmöglichkeiten an.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Drücken Sie die Funktionstaste F1-Hilfe um alle im System angelegten Datensätze anzuzeigen. Doppelklicken Sie dann auf den gewünschten Stammsatz.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "In allen Apps steht die Funktion Daten auswählen zur Verfügung. Nach dem Aufruf dieser Funktion können Sie mithilfe der Auswahlfelder nach den gewünschten Stammdaten suchen,",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Klicken Sie rechts neben dem relevanten Feld auf das Lupensymbol. Das System zeigt die zuletzt verwendeten Stammsätze an.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 105,
+   "nr": 105,
+   "frage": "Vertriebsbereichsdaten sind für den Vertrieb relevant. Sie gelten für den jeweiligen...",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Vertriebsbereich",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Buchungskreis",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Lagerort",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 106,
+   "nr": 106,
+   "frage": "Die wichtigsten Kundenstammdaten für Vertriebsprozesse können in den Vertriebsbereichsdaten gepflegt werden. Um die Datenbearbeitung zu erleichtern, sind die entsprechenden Felder auf vier verschiedene Registerkarten aufgeteilt. Wie nennen sich diese Registerkarten?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Aufträge",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Versand",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Fakturierung",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Partnerrollen",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Einkauf",
+     "richtig": false
+    },
+    {
+     "id": "F",
+     "text": "Konditionen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 107,
+   "nr": 107,
+   "frage": "Für die Kundenauftragsabwicklung benötigen Sie die obligatorischen Partnerrollen. Wie nenne diese sich?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Auftraggeber",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Warenempfänger",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Rechnungsempfänger",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Regulierer",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Lieferant",
+     "richtig": false
+    },
+    {
+     "id": "F",
+     "text": "Spediteur",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 108,
+   "nr": 108,
+   "frage": "Beim Anlegen eines Materialstamms müssen Sichten ausgewählt werden. Welche Aussagen zu diesen Sichten sind korrekt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Grunddaten erhalten Informationen über das Material, die für den gesamten Mandanten gültig sind.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Die Materialstammsichten, die vertriebsrelevante Informationen enthalten, sind von der Verkaufsorganisation und dem Vertriebsweg abhängig.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Es besteht keine Verbindung zwischen der Materialart und den auswählbaren Sichten.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Beim Anlegen müssen alle relevanten Sichten ausgewählt werden, da später keine zusätzlichen Sichten hinzugefügt werden können.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 109,
+   "nr": 109,
+   "frage": "Welche Stammdaten kann man mit der Kunden-Material-Info kombinieren?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kundenstamm",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Materialstamm",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Konditionsstammdaten",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 110,
+   "nr": 110,
+   "frage": "Welche dieser Geschäftsvorfälle und Funktionen können direkt aus einem Kundenauftrag ausgelöst werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Anlegen eines Auslieferungsauftrags in SAP EWM",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Verfügbarkeitsprüfung für die bestellten Materialien",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Bearbeitung und Überwachung des gesamten Fremdbeschaffungsprozesses",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Anlegen eines Fertigungsauftrags für die Montageabwicklung",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Bedarfsübergabe an die Disposition",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 111,
+   "nr": 111,
+   "frage": "Zu den Konditionsstammdaten gehören Stammdaten für ...",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Preise",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Zu- und Abschläge",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Fracht",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Steuern",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Volumen",
+     "richtig": false
+    },
+    {
+     "id": "F",
+     "text": "Sparten",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 112,
+   "nr": 112,
+   "frage": "Welche Belege sind Verkaufsbelege?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Fakturabeleg",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Retouren",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Gutschrift",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Terminauftrag",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 113,
+   "nr": 113,
+   "frage": "Die Konditionsart steuert die Eigenschaften des Konditionsstammsatzes, u.a. folgende:",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Konditionsklasse (z.B. Preis oder Rabatt)",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Staffeln",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ebene (Kopf- und/oder Positionsebene)",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Gültigkeitszeitraum",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Lieferungen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 114,
+   "nr": 114,
+   "frage": "Mit welcher Technik arbeitet die Automatische Preisfindung im SAP System?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Konditionstechnik",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Stammdatentechnik",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Verkaufstechnik",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Preisfindungstechnik",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 115,
+   "nr": 115,
+   "frage": "Welche der folgenden Aussagen sind richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie können Gültigkeitszeiträume für Konditionsstammsätze definieren.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Gültigkeitszeiträume für Konditionen dürfen Sich überschneiden.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Gültigkeitszeiträume für Konditionen dürfen Sich nicht überschneiden.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 116,
+   "nr": 116,
+   "frage": "Welche der folgenden Aussagen sind richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Falls Sie eine Unterscheidung der Stammdaten nach Vertriebswegen benötigen, müssen Sie einen repräsentativen Vertriebsweg einrichten.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die Stammdaten der repräsentativen Sparte gelten für alle Sparten, für die Sie diese Referenz eingerichtet haben.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Nachrichten sind Informationen, die über verschiedene Medien, wie z.B. E-Mail oder Electronic Data Interchange (EDI), an den Kunden gesendet werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Die Nachrichtenfindung erfolgt wie die Preisfindung über die Konditionstechnik.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Sie können einen Positionsvorschlag im Vertrieb für Kundenaufträge verwenden.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 117,
+   "nr": 117,
+   "frage": "Nachrichten können sofort beim Sichern oder durch ein regelmäßig ablaufendes Standardprogramm gesendet werden. Wie nennt sich dieses Standardprogramm?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "RSNAST00",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "NASTRA00",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "STRANA00",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 118,
+   "nr": 118,
+   "frage": "Der Benutzer kann sich im ... einen überblick über die unvollständigen Felder in einem Beleg verschaffen.",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Unvollständigkeitsprotokoll",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Fehlerprotokoll",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Unvollständigkeitsstatus",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 119,
+   "nr": 119,
+   "frage": "Das Werk spielt eine zentrale Rolle in den Vertriebsprozessen und ist daher bereits beim Anlegen von Kundenaufträgen von Bedeutung. Das Werk ist u.a. für folgende Funktionen von Bedeutung:",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Steuerfindung",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Verfügbarkeitsprüfung",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ermittlung der zuständigen Versandstelle",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Faktura Buchung",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 120,
+   "nr": 120,
+   "frage": "Da das Auslieferungswerk von entscheidender Bedeutung für den gesamten Prozess ist, versucht das System bereits beim Anlegen von Kundenaufträgen automatisch, das richtige Werk aus den Stammdaten zu ermitteln. Auf welcher Ebene wird das Werk ermittelt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Positionsebene",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Kopfebene",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Einteilungsebene",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Werksebene",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 121,
+   "nr": 121,
+   "frage": "Nach welcher Reihenfolge findet die automatische Werksermittlung statt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kunden-Material-Info -> Kundenstammsatz Warenempfänger -> Materialstammsatz",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Kunden-Material-Info -> Kundenstammsatz Auftraggeber -> Materialstammsatz",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Materialstammsatz -> Kundenstammsatz Warenempfänger -> Kunden-Material-Info",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Kundenstammsatz Auftraggeber -> Kunden-Material-Info -> Materialstammsatz",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 122,
+   "nr": 122,
+   "frage": "Welche Funktionen sind von der Versandstelle abhängig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Versandterminierung",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Routenfindung",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Erstellen der Lieferung",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Anlieferterminierung",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 123,
+   "nr": 123,
+   "frage": "Welche dieser Aussagen beschreibt zutreffend die Verwendung von Preiskonditionssätzen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Materialpreis hängt normalerweise von der Verkaufsorganisation und dem Vertriebsweg ab.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "In SAP S/4HANA ist es nicht möglich, Materialpreise auf einen bestimmten Gültigkeitszeitraum zu beschränken.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Staffeln können nur in Konditionssätzen verwenden werden, die Kundenrabatte darstellen.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "SAP unterstützt die Erstellung kundenindividueller Konditionssätze.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 124,
+   "nr": 124,
+   "frage": "Was sind die Kriterien für die automatische Versandstellenfindung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Versandbedingungen aus dem Auftraggeberstammsatz oder Warenempfänger",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Ladegruppe aus dem Materialstammsatz",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Auslieferungswerk",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Versandbedingung aus dem Lieferantenstammsatz",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 125,
+   "nr": 125,
+   "frage": "Wo kann in SAP S/4HANA Sales die Identität eines Vertriebsmitarbeiters festgehalten werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "in einem Erlöskonto",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "In SAP Extended Warehouse Management (EWM)",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Im Kundenauftrag",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "In den Kundenstammdaten",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 126,
+   "nr": 126,
+   "frage": "Welche Kriterien werden bei der Routenfindung verwendet?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Abgangszone der Versandstelle",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Versandbedingung Auftraggeberstammsatz oder Warenempfänger",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Transportgruppe Materialstammsatz",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Transportzone des Warenempfängers",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Ladegruppe Materialstammsatz",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 127,
+   "nr": 127,
+   "frage": "Wie nennen sich die Zeitbausteine der Versand- und Transportterminierung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Richtzeit",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Ladezeit",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Transportdispositionsvorlaufzeit",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Transitzeit",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Wunschlieferdatum",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 128,
+   "nr": 128,
+   "frage": "Welche Aussagen beschreiben zutreffen die Nutzung wichtiger Vorlaufzeiten und Datumsangaben bei der Versandterminierung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Versandterminierung kann zu einem anderen Ergebnis führen, wenn Sie das Auslieferungswerk in der Kundenauftragsposition manuell mit einem anderen Werk überschreiben.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Das Transportdispositionsdatum gibt das Datum an, an dem die Waren das Auslieferungswerk verlassen müssen.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Transportdispositionsvorlaufzeit gibt die Zeit an, die für den Transport der Waren zum Standort des Kunden benötigt wird",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Das System nutzt die Richtzeit zur Rückwärtsterminierung vom Ladedatum, und das Materialbereitstellungsdatum zu ermitteln",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 129,
+   "nr": 129,
+   "frage": "Wieviel Einteilungen erzeugt das System mindestens, wenn es bei einem Auftrag mit einer Position eine Vorwärtsterminierung durch führt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "zwei",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "drei",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "eine",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 130,
+   "nr": 130,
+   "frage": "Welche der folgenden Aussagen beschreiben die Auswirkungen des Wunschlieferdatums in einem Verkaufsbeleg?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Eine Änderung am Wunschlieferdatum kann das Ergebnis der Verfügbarkeitsprüfung beeinflussen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Mehrere Auftragspositionen mit verschiedenen Wunschlieferdaten können zu einem Liefersplit führen",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Bei der Terminierung eines Kundenauftrags beginnt das System mit dem Wunschlieferdatum und führt eine Vorwärtsterminierung durch.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Eine Änderung des Wunschlieferdatums im Auftragskopf wird automatisch in die Positionen übernommen, die bereits eingegeben wurden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 131,
+   "nr": 131,
+   "frage": "Die Verfügbarkeitsprüfung erfolgt bei der Auftragsbearbeitung in folgenden Fällen:",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das Material setzt eine Verfügbarkeitsprüfung voraus.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Im Customizing ist für den betreffenden Vorgang die Verfügbarkeitsprüfung festgelegt.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Im Kundenstammsatz ist die Verfügbarkeitsprüfung aktiviert",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 132,
+   "nr": 132,
+   "frage": "Zu welchen Datum findet die Materialverfügbarkeitsprüfung statt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Materialbereitstellungsdatum",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Transportdispositionsdatum",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Ladedatum",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 133,
+   "nr": 133,
+   "frage": "Welche der folgenden Aussagen sind richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das System führt zunächst immer eine Rückwärtsterminierung ausgehend vom Wunschlieferdatum durch.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Das System führt zunächst immer eine Vorwärtsterminierung ausgehend vom Wunschlieferdatum durch.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Materialverfügbarkeitsprüfung in Kundenaufträgen wird auf Werksebene für die jeweilige Position durchgeführt.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Sie können den Umfang der Verfügbarkeitsprüfung durch Einträge in bestimmten Steuerungstabellen im Customizing beeinflussen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 134,
+   "nr": 134,
+   "frage": "Sie können u. a. konfigurieren, welche Informationen bei der Verfügbarkeitsprüfung berücksichtigt werden sollen. Welche sind Diese?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Bestände",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Zugänge",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Abgänge",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Reservierungen",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "gesperrte Bestände",
+     "richtig": false
+    },
+    {
+     "id": "F",
+     "text": "Prüflosbestände",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 135,
+   "nr": 135,
+   "frage": "In welchem Stammsatz können Sie Angaben zu Komplett- oder Teillieferung hinterlegen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "in der Kunden-Material-Info",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "im Materialstammsatz",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "im Lieferantenstammsatz",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "im Kundenstammsatz",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 136,
+   "nr": 136,
+   "frage": "Wo können Sie ein Kennzeichen für Komplettlieferung setzen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kundenstammsatz",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Auftrag",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Kunden-Material-Info",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Materialstammsatz",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 137,
+   "nr": 137,
+   "frage": "Sie legen einen Auftrag für einen Kunde an. Sie sind sich nicht sicher, ob dieser Kunde Teillieferungen akzeptiert oder auf einer Komplettlieferung besteht. Welche der folgenden Aussagen trifft in diesem Fall zu?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Jede Einteilung in einem Kundenauftrag hat ihr eigenes Kennzeichen für Teillieferungen.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Im Kunden-Material-Informationssatz können Sie festlegen, ob für einen Kundenauftrag Komplettlieferung erforderlich ist.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Regeln, die über Teillieferungen für die einzelnen Auftragspositionen entscheiden, werden normalerweise vom Warenempfänger abgerufen.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Beim Anlegen des Auftrags können Sie auf der Registerkarte \"Versand\" einsehen, ob für den Auftrag eine Komplettlieferung erforderlich ist.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 138,
+   "nr": 138,
+   "frage": "Welche Aussagen beschreiben zutreffend die Nachrichtenverarbeitung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Nachrichten müssen immer sofort verarbeitet werden",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Es ist möglich, eine Vorschau der Nachricht anzuzeigen",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "für Nachrichten können verschiedene Ausgabekanäle verwendet werden, z. B. Druck oder E-Mail",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Nachrichten müssen immer manuell verarbeitet werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 139,
+   "nr": 139,
+   "frage": "Wozu können Sie den Belegfluss nutzen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Um Vorgängerbelege anzuzeigen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Um Stammdaten zu pflegen",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Um direkt in die Belege zu verzweigen",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Um den Bearbeitungsstatus von Belegen zu ändern",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 140,
+   "nr": 140,
+   "frage": "Welche Funktionen hat bei der Rückstandsbearbeitung in S/4HANA das BOP-Segment?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Es legt Auswahlkriterien zur Ermittlung von Bedarfen fest, die während eines BOP-Laufs gleich gehandhabt werden müssen, beispielsweise Material oder Kunde.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Es wendet einen Priorisierer an, der die Bedarfe in eine bestimmten Reihenfolge bringt, z. B. Lieferpriorität oder Kundengruppe.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Es steuert, welche Bestätigungsstrategie bei einem Rückstandsbearbeitungslauf anzuwenden ist, z. B. gewinnen, verlieren oder umverteilen",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Es führt eine Massen-Verfügbarkeitsprüfung für Bedarfe durch (Kundenauftragspositionen) die online oder als Hintergrundjob eingeplant ausgeführt wird.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 141,
+   "nr": 141,
+   "frage": "Am 17. Jan wird ein Auftrag mit dem 31. Januar als Wunschlieferdatum angelegt. Die Transitzeit beträgt 6 Tage, die Ladezeit 1 Tag, die Richtzeit 4 Tage und die Transportdispositionsvorlaufzeit 2 Tage. Wochenenden und Feiertage werden nicht berücksichtigt. Wie reagiert das System?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Auslieferung muss spätestens bis zum 23. Januar angelegt werden",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Zur Ermittlung des bestätigten Lieferdatums wird eine Vorwärtsterminierung durchgeführt",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Auslieferung muss am 20. Januar angelegt werden",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Das Wunschlieferdatum des Kunden kann bestätigt werden.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 142,
+   "nr": 142,
+   "frage": "\"Kunde\" und FI-Debitor\" sind Beispiele für welche der folgenden Kategorien?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Geschäftspartnertyp",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Geschäftspartnerfunktion",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Geschäftspartnergruppierung",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Geschäftspartnerrolle",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 143,
+   "nr": 143,
+   "frage": "In der Sap-Fiori-App \"Bestand - Einzelmaterial\" sehen Sie die Bestandsübersicht für ein Material. Welche Informationen lassen sich dort anzeigen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das Werk, in dem das Material gelagert wird",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Der Available-to-Promise-Bestand (ATP-Menge) des Materials",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Der zukünftige Bedarf für das Material",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Der frei verwendbare Bestand des Materials",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Eine Liste aller vorhandenen Bestandsbewegungen für dieses Material",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 144,
+   "nr": 144,
+   "frage": "Welche Auswirkungen hat die Stornierung einer Faktura?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Dadurch wir der Fakturierungsstatus der Auslieferung und des Kundenauftrags zurückgesetzt.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Dadurch wird der Originalbuchhaltungsbeleg aktualisiert , und zwar durch Umkehrung der Buchungen.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Dadurch wird eine Gutschrift erstellt, sodass der Kunde eine Rückerstattung erhält.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Dem Fakturabeleg wird dadurch eine zweite Position hinzugefügt, die die erste Position aufhebt.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 145,
+   "nr": 145,
+   "frage": "Welche Geschäftspartnertypen sind gültig, wenn Sie einen Geschäftspartnerstammsatz (Kundenstammsatz) anlegen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Lieferant",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Person",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Kunde",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Gruppe",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Organisation",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 146,
+   "nr": 146,
+   "frage": "Welche Aussagen beschreiben zutreffend die Nutzung der Auslieferung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Im Gegensatz zum Verkaufsbeleg enthält die Auslieferung Einteilungen",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Beim Anlegen einer Auslieferung werden wichtige Informationen aus dem Kundenauftrag in die Auslieferung kopiert",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Auslieferung dient als wichtiger Beleg für die Planung, Bearbeitung und Überwachung von Versandaktivitäten.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "für Bearbeitung und Pflege von Auslieferungen ist eine Verkaufsorganisation zuständig",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 147,
+   "nr": 147,
+   "frage": "Welche Aussage beschreibt die Nutzung von Organisationseinheiten in SAP S/4HANA Sales?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "SAP S/4HANA Sales nutz eine Kombination aus eigenen Organisationseinheiten und Einheiten aus anderen Systembereichen.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "SAP S/4HANA Sales nutz ausschließlich eigene Organisationseinheiten.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "SAP S/4HANA Sales verfügt nicht über eigene Organisationseinheiten. Es werden lediglich allgemeine Organisationseinheiten genutzt.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 148,
+   "nr": 148,
+   "frage": "Welche Aussagen beschreiben zutreffend die Nutzung von Auslieferungen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Versandstelle einer Auslieferung kann jederzeit geändert werden.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Sie können mehrere Kundenaufträge in einer Auslieferung zusammenfassen unter der Voraussetzung, dass die Warenempfänger für die Auslieferung unterschiedlich sind.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Jede Auslieferung in SAP S/4HANA ist eindeutig einer Versandstelle zugeordnet.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Beim Anlegen einer Auslieferung mit Bezug auf einen Kundenauftrag können alle relevanten Daten aus dem Kundenauftrag kopiert werden",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 149,
+   "nr": 149,
+   "frage": "Es wird ein Kundenauftrag für ein Material eingegeben, das in ausreichender Menge vorhanden ist. Allerdings ist das Wunschlieferdatum zu früh, sodass es nicht bestätigt werden kann. Wie würde der Benutzer darauf aufmerksam gemacht werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das System zeigt das Bild \"(Keine Vorschläge)\" an, um auf das Problem aufmerksam zu machen.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "für die Auftragsposition werden mehrere Einteilungen festgelegt.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ein Unvollständigkeitsprotokoll wird erstellt",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 150,
+   "nr": 150,
+   "frage": "Jeder Vertriebsbeleg enthält eine Vielzahl von Daten. Welche Aussage beschreibt zutreffend, wie diese Daten abgerufen werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Im Prinzip können Daten in Verkaufsbelegen aus Vorgängerbelegen übernommen oder aus Stammdaten abgerufen werden.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Ein Fakturabeleg kann niemals Daten direkt aus einem Vertriebsbeleg abrufen.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die meisten Daten werden automatisch aus verschiedenen Quellen abgerufen. Diese Daten können oft manuell überschrieben werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Felder im Bereich \"Allgemeine Daten\" des Kundenstamms sind beim Anlegen eines Verkaufsbeleg nicht von Bedeutung.",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Da die in Angeboten enthaltenen Informationen voneinander abweichen können, darf ein Kundenauftrag immer nur mit Bezug auf ein einziges Angebot angelegt werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 151,
+   "nr": 151,
+   "frage": "Für ein Material gestaltet sich die anfängliche Bestandssituation wie folgt: - Der verfügbare Werksbestand beträgt 100 Stück, - geplante Wareneingänge aus Bestellungen belaufen sich auf 50 bzw. 60 Stück, - Der Bedarf aus vorhandenen Kundenaufträgen beläuft sich auf 100, 40 und 50 Stück. - Sie erfassen einen zusätzlichen Kundenauftrag über 10 Stück. Welche Aussagen beschreiben die geschilderte Situation korrekt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Nach der Verfügbarkeitsprüfung werden mehr als 10 Stück bestätigt",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Nach der Verfügbarkeitsprüfung werden genau 10 Stück bestätigt",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Verfügbarkeitsprüfung weist Sie darauf hin, dass weniger als 10 Stück bestätigt werden können.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Abhängig vom Wunschlieferdatum des Kunden führt das System möglicherweise eine Vorwärtsterminierung durch",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 152,
+   "nr": 152,
+   "frage": "Was sind Merkmale bei der Bearbeitung von Gutschriftsanforderungen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Wenn Positionen aus Gutschriftsanforderungen mit einem Absagegrund abgelehnt werden, sind sie zwar nach wie vor in der Fakturierung enthalten, aber mit dem Wert null.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Bei ihrer Erstellung wird eine Gutschriftsanforderung für die Fakturierung gesperrt.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Unter bestimmten Umständen könnte eine Gutschriftsanforderung auch dann fakturiert werden, wenn die Fakturasperre nicht aufgehoben wurde.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Damit das System eine Gutschriftsanforderung als vollständig betrachtet muss ein Auftragsgrund erfasst werden.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 153,
+   "nr": 153,
+   "frage": "Ihre Firma hat vier Vertriebsbereiche (Kombinationen aus Verkaufsorganisation, Vertriebsweg und Sparte). Und zwar: 1000/10/00, 1000/12/00, 2000/10//00 und 2000/12/00. Ihr Kunde 12345 erteilt Ihnen Aufträge in allen diesen Vertriebsbereichen. Wie oft müssen die allgemeinen Daten für diesen Kunden erstellt werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Einmal",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Mindestens zweimal",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Dreimal",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Viermal",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 154,
+   "nr": 154,
+   "frage": "Sie legen eine Auslieferung für einen Kundenauftrag an. Der Kundenauftrag enthält mehrere Positionen, jede mit einer einzelnen Einteilung. Welches Feld in den Auftragspositionen könnte das System veranlassen, mehrere Lieferungen für diesen Auftrag zu erstellen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Zahlungsbedingung",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Lagerort",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Versandstelle",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Auslieferungswerk",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 155,
+   "nr": 155,
+   "frage": "Welche Aussagen beschreiben zutreffend das Szenario einer Kundeneinzelfertigung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Wenn Sie bereit sind, mit der Produktion des zu verkaufenden Materials zu beginnen, erstellen Sie durch Umwandlung eines Fertigungsauftrags einen Planauftrag für das Material.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Beim Anlegen des Fertigungsauftrags überträgt das System die bestätigte Menge und das Materialbereitstellungsdatum aus dem Fertigungsauftrag in den Kundenauftrag",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die im Rahmen einer Kundeneinzelfertigung produzierten Materialien werden in den allgemein verfügbaren und frei verwendbaren Bestand gebucht",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Die jeweilige Menge und das Materialbereitstellungsdatum werden als Kundeneinzelbedarf aus dem Kundenauftrag in die Disposition übernommen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 156,
+   "nr": 156,
+   "frage": "Welche der folgenden Organisationseinheiten sind Teil des Vertriebsbereichs?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Verkaufsorganisation",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Lagerort",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Vertriebsweg",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Versandstelle",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Sparte",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 157,
+   "nr": 157,
+   "frage": "Auf welchen der folgenden Belege kann ein Angebot referenzieren?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Gutschriftsanforderung",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Lieferungen",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Anfragen",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Fakturabelege",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 158,
+   "nr": 158,
+   "frage": "Welche Felder werden in der Sicht \"Vertrieb: allg./Werk\" eines Materials gepflegt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Verfügbarkeitsprüfung",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Steuerklassifikation",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Transportgruppe",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Positionstypengruppe",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Ladegruppe",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 159,
+   "nr": 159,
+   "frage": "Welche der folgenden Aussagen beschreibt zutreffend die Bearbeitung eines Kundenauftrags?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ein Kundenauftrag enthält bestätigte Liefermengen und bestätigte Liefertermine auf Positionsebene",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "In einem Kundenauftrag sind alle Einzelheiten zu den vom Kunden bestellten Materialien oder Dienstleistungen erfasst.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ein Kundenauftrag muss immer auf der Grundlage auftragsbezogener Fakturierung in Rechnung gestellt werden",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Ein Kundenauftrag enthält Informationen, die zur Durchführung des gesamten Vertriebsprozesses nötig sind.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 160,
+   "nr": 160,
+   "frage": "Ihr Unternehmen hat eine komplexe Organisationsstruktur, die in SAP S/4HANA abgebildet ist. Welche Bedeutung hat das für die Erstellung der Grunddatensichten für Materialstammsätze?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie werden für jedes Werk erstellt",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Sie werden für jeden Mandanten erstellt",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sie werden unabhängig von Organisationseinheiten erstellt",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Sie werden für jede Verkaufsorganisation und jeden Vertriebsweg erstellt",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Sie werden für jeden Buchungskreis erstellt",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 161,
+   "nr": 161,
+   "frage": "Welche Aufgaben hat die Versandstelle?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Eine Versandstelle kann nur den Versand von Materialien aus einem einzigen Werk steuern",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Jede Auslieferung gehört eindeutig zu genau einer Versandstelle und wird von dieser bearbeitet.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Eine Versandstelle stellt einen physische Ort dar, an dem Bestand gelagert wird.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Die Versandstelle ist im Versand die höchste Organisationseinheiten",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 162,
+   "nr": 162,
+   "frage": "Welche Aussagen beschreiben zutreffen die Rolle des Lagerorts?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Lagerort ist Teil der Struktur von SAP Extended Warehouse Management (EWM)",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Jedem Werk muss mindestens ein Lagerort zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Der Lagerort wird für die mengenmäßige Bestandsführung (IM) verwendet.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Jeder Lagerort wird eindeutig einem Buchungskreis zugeordnet",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 163,
+   "nr": 163,
+   "frage": "Welchen Zweck erfüllt ein Positionsvorschlag?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ein Kunde bestellt häufig die selbe Materialkombination und Sie möchten, das sich die Aufträge dieses Kunden schneller erfassen lassen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Sie möchten einem Kunden für seine Erstbestellung eine bestimmte Materialauswahl empfehlen",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sie möchten verschiedene Materialien mit der Materialnummer des Kunden in einen Kundenauftrag eingeben.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Sie möchten einen Satz an kundenindividuellen Preisen für die von diesem Kunden bestellten Materialien anwenden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 164,
+   "nr": 164,
+   "frage": "Welche Aussagen treffen auf die Retouren- und Gutschriftbearbeitung zu?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Retouren und Gutschriftsanforderungen sind Beispiele für Verkaufsbelegarten",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Retouren können mit Bezug auf Aufträge angelegt werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Eine Retourengutschrift wird mit Bezug auf eine Retourenanlieferung angelegt.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Gutschriftsanforderungen können mit Bezug auf Fakturabelege oder Aufträge angelegt werden.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Beim Wareneingang für eine Retourenanlieferung wird Bestand in den frei verwendbaren Bestand gebucht.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 165,
+   "nr": 165,
+   "frage": "Sie haben eine Kundenauftragsposition erfasst. Wie ermittelt das System das Auslieferungswerk für die Position?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Zuerst Prüft es den Materialstamm und anschließend den Kundenstamm für den Warenempfänger. Wenn nichts gefunden wird, Prüft das System den Kunden-Material-Informationssatz",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Es Prüft zunächst den Kunden-Material-Informationssatz, dann den Kundenstamm des Warenempfängers und schließlich den Materialstammsatz",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Es Prüft zunächst den Kunden-Material-Informationssatz, dann den Kundenstamm des Auftraggebers und schließlich den Materialstamm",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Wenn weder im Materialstamm noch im Kundenstamm des Auftraggebers ein Auslieferungswerk gefunden werden kann, sucht das System nach einem Eintrag im Kunden-Material-Informationssatz",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 166,
+   "nr": 166,
+   "frage": "Welche der folgenden Aussagen zu den Organisationseinheiten Vertriebsweg und Sparte sind richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Man benötigt neben der Verkaufsorganisation und der Sparte mindestens einen Vertriebsweg um einen Vertriebsbereich abbilden zu können.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Man benötigt mindestens eine Sparte um einen Kundenauftrag anlegen zu können.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "wenn bereits unterschiedliche Vertriebswege angelegt wurden, erübrigt sich die Angabe einer Sparte",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Es ist möglich, mit einer übergreifenden Sparte mehrere Produktlinien zusammenzufassen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 167,
+   "nr": 167,
+   "frage": "Vervollständigen Sie den Satz: Zur Abbildung der Vertriebsprozesse sind (werden)",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "keine eigenen Organisationseinheiten erforderlich. Es wird auf die allgemeinen Organisationseinheiten zurückgegriffen.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "ausschließlich solche Organisationseinheiten verwendet, die auch in der Anwendungskomponente SD zur Anwendung kommen.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Organisationseinheiten verwendet, die sowohl im Vertrieb als auch in den anderen Modulen des SAP Systems benötigt werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "eigene Organisationseinheiten erforderlich",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 168,
+   "nr": 168,
+   "frage": "Welche Aussagen treffen auf den Kundenstammsatz zu?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Wenn ein Kunde Bestellungen über mehrere Vertriebsbereiche hinweg aufgibt, müssen die Vertriebsbereichsdaten für diesen Kunden in allen Vertriebsbereichen identisch sein.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Sie können im Customizing die Einstellungen so ändern, dass bestimmte Felder im Kundenstamm nicht angezeigt werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Vertriebsbereichsdaten basieren auf einer Kombination aus Verkaufsorganisation, Vertriebsweg und Sparte.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "In den Vertriebsbereichsdaten eines Kunden können mehrere Warenempfänger hinterlegt werden.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Sobald ein Kundenstammsatz angelegt wurde, ist es nicht mehr möglich, diesem Stammsatz weitere Partnerrolle hinzuzufügen.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 169,
+   "nr": 169,
+   "frage": "Der zentrale Beleg im Vertriebsprozess in SAP S/4HANA ist der Kundenauftrag. Welche Aussagen beschreiben die Nutzung des Kundenauftrags zutreffend?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Es ist möglich einen einzelnen Kundenauftrag anzulegen, der sich auf mehrere Angebote für denselben Kunden bezieht.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Die Stornierung des gesamten Kundenauftrags führt immer zu dessen Löschung,",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Es können mehrere Kundenaufträge mit Bezug auf das selbe Angebot erstellt werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Es ist möglich, eine Kundenauftragsposition abzusagen, nachdem bereits eine Auslieferung für die gesamte Auftragsmenge erstellt wurde.",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Kundenaufträge dokumentieren den Kundenbedarf und führen Funktionen wie Preisfindung, Verfügbarkeitsprüfung und Versandterminierung aus.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 170,
+   "nr": 170,
+   "frage": "Sie möchten das Material MAT-4711 über die Verkaufsorganisation V100, Vertriebsweg V1 und Sparte 00 (Vertriebsbereich V100/V1/00) zum Verkauf anbieten. Welche Aussagen beschreiben zutreffen, wie das Material anzulegen ist?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Sicht \"Vertrieb/allg.Werk\" im Materialstamm muss für die Verkaufsorganisation und die Sparte angelegt werden",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die Grunddaten des Materials müssen für die Verkaufsorganisation angelegt werden.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Sichten \"Verkauf1\" und \"Verkauf2\" im Materialstamm müssen für die Verkaufsorganisation und den Vertriebsweg angelegt werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Sie müssen die Vertriebssichten 1 und 2 für das Material anlegen bevor sie es in einem Kundenauftrag eingeben können.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 171,
+   "nr": 171,
+   "frage": "Welche Aussagen beschreiben zutreffend die Nutzung der Versandstelle?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Es muss mindestens eine Versandstelle vorhanden sein damit Auslieferungen erstellt werden können.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Die Versandstelle wird einer Kombination aus Werk und Lagerort zugewiesen.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Versandstelle ist im Kundenauftrag auf Kopfebene zu finden",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Eine Versandstelle kann mehreren Werken zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Jede Lieferung wird von genau einer Versandstelle bearbeitet.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 172,
+   "nr": 172,
+   "frage": "Welche der folgenden Geschäftsvorfälle sind Teil von SAP S/4HANA Sales?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ermittlung der Bezugsquelle",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Presales",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Versand",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Rechnungsprüfung",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Vertrieb",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 173,
+   "nr": 173,
+   "frage": "Sie haben einen Kundenauftrag mit zwei Positionen angelegt und sind jetzt an der Preisfindung interessiert. Welche Aussage beschreibt zutreffend, auf welche Art und Weise Preisfindungsinformationen eingesehen werden können?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Bei Anzeige der Daten auf Positionsebene können Sie die Preisfindung für die jeweilige Position anzeigen, indem Sie die Registerkarte \"Konditionen\" auswählen.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Eine detaillierte Analyse der Preisfindung kann aufgerufen werden, wenn Sie die Konditionen im Belegkopf anzeigen und dann die Option \"Analyse\" auswählen.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Bei Anlegen eines Kundenauftrags können Sie die Konditionen für den gesamten Auftrag anzeigen, indem Sie zum Belegkopf navigieren.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Die Preisfindung ist für jede Einteilung verfügbar, und zwar aufgrund der Auswirkungen die das Lieferdatum auf die Auswahl der Konditionssätze hat.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 174,
+   "nr": 174,
+   "frage": "Es befinden sich 100 Stück im Bestand. Es liegen Bestellungen mit den Mengen 50 und 60 Stück vor. Es liegen Kundenaufträge mit den Mengen 100, 40 und 50 Stück vor. Der eingehende Auftrag hat folgende Eigenschaften: Die Auftragsmenge beträgt 20 Stück. Der Kunde wünscht zumindest eine Teillieferung zum frühestmöglichen Datum. Welche der folgenden Aussagen unter der Berücksichtigung aller Angabe ist Korrekt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "zwei Teillieferungen a 10 Stück werden bestätigt, von denen das erste zum Wunschlieferdatum des Kunden geliefert werden kann.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Am Wunschlieferdatum des Kunden können 20 Stück geliefert werden.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Eine Einmallieferung von 20 Stück wird für ein Datum bestätigt das nach dem Wunschlieferdatum liegt.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Zwei Teillieferungen a 10 Stück werden bestätigt, können aber beide nicht am Wunschlieferdatum des Kunden geliefert werden.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 175,
+   "nr": 175,
+   "frage": "Nachdem Sie eine Auslieferung mit Bezug auf einen Kundenauftrag angelegt haben, welche der folgenden Angaben im Belegfluss kann angezeigt werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das Erstellungsdatum des Kundenauftrags",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Die Zahlungsbedingung für die Auslieferung",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Der Gesamtstatus der Auslieferung",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Die Belegnummer des Kundenauftrags",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Der Benutzer der die Auslieferung angelegt hat",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 176,
+   "nr": 176,
+   "frage": "Wie funktionieren Versand- und Transportterminierung in einem Kundenauftrag?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ausgangspunkt für die Rückwärtsterminierung ist das Wunschlieferdatum des Kunden",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Ausgangspunkt für die Vorwärtsterminierung ist das Materialbereitstellungsdatum.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ziel der Versand- und Transportterminierung ist es, die Transportkosten so gering wie möglich zu halten",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "In der Regel führt das System Zuerst eine Vorwärtsterminierung durch. Wenn das nicht erfolgreich ist, wird die Rückwärtsterminierung durchgeführt.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 177,
+   "nr": 177,
+   "frage": "Wozu dient der Prozessablauf?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Anzeigen der Historie relevanter Vorgänger- und Folgebelege",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Ermöglichen der direkten Erstellung von Folgebelegen",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Verhindern des Zugriffs auf die Infoblätter für die entsprechenden Belege",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Überwachung des Status von Belegen im Verkaufsprozess",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 178,
+   "nr": 178,
+   "frage": "Welche Aufgabe hat die Versandstelle?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Eine Versandstelle kann nur den Versand von Materialien aus einem einzigen Werk steuern.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die Versandstelle ist im Versand die höchste Organisationseinheit.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Eine Versandstelle stellt einen physischen Ort dar, an dem Bestand gelagert wird.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Jede Auslieferung gehört eindeutig zu genau einer Versandstelle und wird von dieser bearbeitet.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 179,
+   "nr": 179,
+   "frage": "Welche dieser Funktionen können direkt aus dem Kundenauftrag ausgelöst werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kommissionierung und Rückmeldung über die Funktionen der Lagerverwaltung",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Ermittlung der relevanten Preise, Rabatte und Steuern",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Bedarfsübergabe an die Disposition",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Verfügbarkeitsprüfung für die bestellten Materialien",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Bearbeitung und Überwachung des Fremdbeschaffungsprozesses",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 180,
+   "nr": 180,
+   "frage": "Wo kann die Identität eines Spediteurs in SAP S/4HANA Sales erfasst werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "In einem Erlöskonto",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "In einem Kunden-Material-Informationsstammsatz",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "In einem Kundenauftrag",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "In den Geschäftspartner-Kundendaten",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 181,
+   "nr": 181,
+   "frage": "Welche der folgenden Aspekte sind Merkmale des SAP Fiori Launchpad?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie verwenden eine transaktionale App zur Überwachung und Analyse komplexer Themen.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Zu den Personalisierungsoptionen im SAP Fiori Launchpad gehören das Hinzufügen und Entfernen von Kacheln/Apps.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ein Anwendungskatalog ist eine Gruppe von Apps, die einem Benutzer im SAP Fiori Launchpad zur Verfügung gestellt werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Auf der Startseite des SAP Fiori Launchpad werden Kacheln und Links angezeigt, mit denen ein Benutzer Apps starten kann.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Jeder Anwendungsrolle kann nur ein Anwendungskatalog zugeordnet werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 182,
+   "nr": 182,
+   "frage": "Welche Aussagen beschreiben zutreffend die Verwendung von Presales-Belegen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Beim Anlegen eines Angebots können Sie nur andere Angebote referenzieren. Andere Belegarten können nicht referenziert werden.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Wenn Sie ein Angebot mit einem Bezug auf einen anderen Beleg anlegen, können Sie die Menge ändern, die in jeder Position referenziert werden soll.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Wenn eine Position in einem Angebot teilweise referenziert wird und nicht erneut referenziert werden soll, setzt die Eingabe eines Absagegrunds den Status der Position auf „Abgeschlossen“.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Der Referenzstatus einer Position in einer Anfrage wird auf „Abgeschlossen“ gesetzt, sobald die erste Referenz erfolgt.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Wenn kundenindividuelle Preisvereinbarungen vorliegen, müssen sie beim Anlegen eines Angebots für den Kunden immer manuell eingegeben werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 183,
+   "nr": 183,
+   "frage": "Welche Aussage trifft auf die Vertriebsabwicklung in SAP S/4HANA zu?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Materialbedarfe aus Kundenaufträgen werden an die Finanzbuchhaltung übertragen.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Für eine Kundenauftragsposition können mehrere Auslieferungen erstellt werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Der Bestand in der Bestandsführung wird aktualisiert, wenn ein Fakturabeleg angelegt wird.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Die Informationen zur Kommissionierung werden im Verkaufsbeleg erfasst.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 184,
+   "nr": 184,
+   "frage": "In welcher Sicht des Materialstamms wird das Feld für das Auslieferungswerk gepflegt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Grunddaten 1",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Vertriebstext",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Vertrieb: VerkOrg 1",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Vertrieb: allgem./Werk",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 185,
+   "nr": 185,
+   "frage": "Der Anfangsbestand für das Material beträgt 100 Stück. Es liegen zwei Bestellungen für jeweils 50 und 60 Stück vor. Es liegen auch Kundenaufträge über 100, 40 und 50 Stück vor. Sie erfassen einen weiteren Kundenauftrag über 20 Stück, für den der Kunde so schnell wie möglich eine Lieferung wünscht und ggf. Teillieferungen akzeptiert.",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Für diesen Kundenauftrag ist kein Bestand zur Bestätigung verfügbar.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die gesamte Auftragsmenge kann für das Wunschlieferdatum des Kunden bestätigt werden.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Zunächst führt das System ausgehend vom Wunschliefertermin des Kunden eine Rückwärtsterminierung durch, um den Materialbereitstellungstermin zu ermitteln.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Am Wunschlieferdatum des Kunden kann keine Lieferung erfolgen.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 186,
+   "nr": 186,
+   "frage": "Der zentrale Beleg im SAP-S/4HANA-Vertriebsprozess ist der Kundenauftrag. Welche Aussagen beschreiben zutreffend die Verwendung des Kundenauftrags?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Jede Position in einem Kundenauftrag muss über eine Auslieferung geliefert werden.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Es können mehrere Kundenaufträge mit Bezug auf dasselbe Angebot erstellt werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Es ist möglich, einen einzelnen Kundenauftrag anzulegen, der sich auf mehrere Angebote für denselben Kunden bezieht.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Kundenaufträge dokumentieren den Kundenbedarf und führen Funktionen wie Preisfindung, Ausgabe und Versandterminierung aus.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Wenn die bestellte Menge aufgrund der Bestandsverfügbarkeit in mehreren Teillieferungen geliefert werden muss, wird jede Teillieferung zu einer separaten Auftragsposition.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 187,
+   "nr": 187,
+   "frage": "Was sind in der Unternehmensstruktur gültige Zuordnungen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Eine Verkaufsorganisation kann nur einem Vertriebsbereich zugeordnet werden.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Eine Verkaufsorganisation kann nur einem Buchungskreis zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Eine Kombination aus Verkaufsorganisation und Vertriebsweg kann mehreren Werken zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Einem Buchungskreis können mehrere Verkaufsorganisationen zugeordnet werden.",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Eine Verkaufsorganisation kann maximal einem Vertriebsweg zugeordnet werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 188,
+   "nr": 188,
+   "frage": "Wofür können Sie den Prozessablauf verwenden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Um den Bearbeitungsstatus von Belegen zu ändern",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Um direkt zu Dokumentinformationsblättern zu navigieren",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Um Vorgängerbelege anzuzeigen",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Um Stammdaten zu pflegen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 189,
+   "nr": 189,
+   "frage": "Partnerrollen stellen die von einem Kunden ausgeführten jeweiligen Benutzerrollen dar und werden im Geschäftspartner eingegeben. Welche Partnerrollen sind für die vollständige Vertriebsabwicklung obligatorisch?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Regulierer",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Vertriebsbeauftragter",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Rechnungsempfänger",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Warenempfänger",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Ansprechpartner",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 190,
+   "nr": 190,
+   "frage": "Welche der folgenden Aussagen trifft auf ein Partnerrollenschema zu?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Im Partnerschema für die Verkaufsbelegart können Sie nur die vier Pflichrollen zuordnen",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Im Verkaufsbeleg müssen Partner auch auf Positionsebene definiert werden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Sie können die obligatorische Erfassung von Partnerrollen festlegen (Pflichtrollen)",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 191,
+   "nr": 191,
+   "frage": "Was steuert die Verkaufsbelegart?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Nummernvergabe",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Vorschlagsfakturaart",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Vorschlagslieferart",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Vorschlagslieferant",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Buchungskreis für Verkauf",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 192,
+   "nr": 192,
+   "frage": "Nach welcher Reihenfolge findet die automatische Werksermittlung statt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kundenstamm Auftraggeber - Kunden-Material-Info - Materialstammsatz",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Kunden-Material-Info - Kundenstammsatz Auftraggeber - Materialstammsatz",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Kunden-Material-Info - Kundenstammsatz Warenempfänger - Materialstammsatz",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Materialstammsatz - Kundenstammsatz Warenempfänger - Kunden-Material-Info -",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 193,
+   "nr": 193,
+   "frage": "Aus welchen der folgenden Ebenen befinden sich in der Verkaufsbelegstruktur Liefermengen und Liefertermine?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kopfebene",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Positionsebene",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Einteilungsebene",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 194,
+   "nr": 194,
+   "frage": "Sie legen einen Auftrag für einen Kunde an. Sie sind sich nicht sicher, ob dieser Kunde Teillieferungen akzeptiert oder auf einer Komplettlieferung besteht. Welche der folgenden Aussagen trifft in diesem Fall zu?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Teilliefervereinbarung in einer Kundenauftragsposition kann aus dem Geschäftspartnersatz für den Auftraggeber vorgeschlagen werden.",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Im Kunden-Material-Informationssatz können Sie festlegen, ob für einen Kundenauftrag Komplettlieferung erforderlich ist.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Jede Einteilung in einem Kundenauftrag hat ihr eigenes Kennzeichen für Teillieferungen.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Wenn für einen Kundenauftrag mit mehreren Positionen eine Komplettlieferung erforderlich ist und eine Position nicht wunschgemäß bestätigt werden kann, kann die Lieferung der anderen Positionen fortgesetzt werden.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 195,
+   "nr": 195,
+   "frage": "Jeder Vertriebsbeleg enthält eine Vielzahl von Daten. Welche Aussagen beschreiben, wie diese Daten abgerufen werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Felder im Bereich \"Allgemeine Daten\" des Kundenstamms sind beim Anlegen eines Vertriebsbelegs nicht von Bedeutung.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die meisten Daten werden automatisch aus verschiedenen Quellen abgerufen, können jedoch im Vertriebsbeleg oft manuell überschrieben werden.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Da die in Angeboten enthaltenen Informationen voneinander abweichen können, darf ein Kundenauftrag immer nur mit Bezug auf ein einziges Angebot angelegt werden.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Im Prinzip können Daten in Vertriebsbelegen aus Vorgängerbelegen übernommen oder aus Stammdaten abgerufen werden.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 196,
+   "nr": 196,
+   "frage": "Aus welchen Ebenen können Sie Vollständigkeitsschemata definieren?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie können solche Schemata nicht für den Verkaufsbelegkopf, Verkaufsbelegposition und Verkaufsbelegeinteilung definieren.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Sie können solche Schemata für den Verkaufsbelegkopf, Verkaufsbelegposition und Verkaufsbelegeinteilung definieren.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 197,
+   "nr": 197,
+   "frage": "Was sind die speziellen Eigenheiten eines Lieferplans?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "In einem Lieferplan sind bereits variable Liefertermine geplant.",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "In einem Lieferplan sind bereits Liefermengen geplant.",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "In einem Lieferplan sind bereits feste Liefertermine geplant.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "In einem Lieferplan sind noch keine Liefermengen geplant.",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 198,
+   "nr": 198,
+   "frage": "In welcher Währung wird der Wertkontrakt fortgeschrieben?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "in der Währung des Buchungskreises",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "in der Währung des Kostenrechnungskreises",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "in der Belegwährung des Abrufauftrags",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "in der Belegwährung des Kontrakts",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 199,
+   "nr": 199,
+   "frage": "Wie stellen Sie sicher, dass ein Kunde nur bestimmte Materialien erhalten kann?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Preisliste",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Konditionsliste",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Sortimentsliste",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Materialausschluss",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Materiallistung",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 200,
+   "nr": 200,
+   "frage": "Welche Aussage beschreibt zutreffend die Nutzung von Organisationseinheiten in SAP S/4HANA Sales?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "SAP S/4HANA Sales verfügt nicht über eigene Organisationseinheiten. Es werden lediglich allgemeine Organisationseinheiten genutzt",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "SAP S/4HANA Sales nutzt ausschließlich eigene Organisationseinheiten",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "SAP S/4HANA Sales nutzt eine Kombination aus eigenen Organisationseinheiten und Einheiten aus anderen Systembereichen",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 201,
+   "nr": 201,
+   "frage": "In Abhängigkeit zu den Verkaufsbelegarten können welche der folgenden Organisationsebenen genutzt werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Verkaufsorganisation",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Verkaufsbüro",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Sparte",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Vertriebsweg",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Verkäufergruppe",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 202,
+   "nr": 202,
+   "frage": "Welche Erfassungshilfen und -techniken stehen im Vertrieb zur Verfügung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sperren",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Freigabeverfahren",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Kundenstammblatt",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Schnelländerung",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "EDI",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 203,
+   "nr": 203,
+   "frage": "Das Verhalten einer Stückliste im Verkaufsbeleg wird durch die Positionstypen der einzelnen Positionen gesteuert. Welche Einstellungen sind dafür notwendig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Im Customizing müssen Sie die Definition und die Zuordnung der Positionstypen für die Haupt- und Unterpositionen der Stückliste im Verkaufsbeleg vornehmen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Im Customizing müssen Sie die Definition und die Zuordnung der Positionstypen für die Hauptpositionen der Stückliste im Verkaufsbeleg vornehmen",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Im Customizing müssen Sie die Definition und die Zuordnung der Positionstypen für die Unterpositionen der Stückliste im Verkaufsbeleg vornehmen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 204,
+   "nr": 204,
+   "frage": "Für welche Aufgaben eignet sich die SAP-App \"Erfüllung von Kundenaufträgen\"?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Zur Zuordnung eines Kundenauftrags zu einem anderen Vertriebsbereich",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Zum Identifizieren und Vervollständigen unvollständiger Kundenaufträge",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Zur Überwachung von Kunden Aufträgen in kritischen Phasen",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Zur Überwachung von Fakturen",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Zum Anzeigen von Kundenaufträgen, die aus verschiedenen Gründen nicht weiter bearbeitet werden können",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 205,
+   "nr": 205,
+   "frage": "Nennen Sie die Ebenen, auf denen der Belegfluss fortgeschrieben wird.",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Positionen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Auftragsentwicklung",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Einteilungen",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Gesamtbeleg",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 206,
+   "nr": 206,
+   "frage": "Welche Aussagen beschreiben zutreffend die Bearbeitung von Kundenaufträgen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kundenauftragspositionen enthalten bestätigte Liefermengen und -termine",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Eine Kundenauftragsposition kann kostenlos sein",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Bezugsquellenfindung von Kundenauftragen erfolgt immer über den vorhandenen Bestand",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Details zum Warenempfänger in einem Kundenauftrag können auf der Ebene der Kundenauftragsposition gepflegt werden",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 207,
+   "nr": 207,
+   "frage": "Welche der folgenden Aussagen sind richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Jeder Auftrag kann mehreren Vertriebsbereichen zugeordnet werden",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Für die Erfassung eines Belegs können Vorschlagswerte hinterlegt werden",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sie sind auf dem Einstiegsbildschirm für die Erfassen von Aufträgen. Hier sind Angaben zum Vertriebsbereich obligatorisch",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Ein Material kann immer mehreren Sparten zugeordnet sein",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Sie können die vertriebsrelevanten Komponenten einer Stückliste in einen Kundenauftrag übernehmen",
+     "richtig": true
+    },
+    {
+     "id": "F",
+     "text": "Die Organisation im Vertrieb wird mithilfe von Verkaufsorganisationen abgebildet. Für jede Verkaufsorganisation müssen eigene Stammdaten, wie z.B. eigene Kunden- und Materialstammdaten sowie eigene Konditionssätze, definiert werden",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 208,
+   "nr": 208,
+   "frage": "Wozu dienen Einteilungen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Einteilung enthält Kunden- und Materialdaten. Da sich der Liefertermin und die Auftragsmenge in der Einteilung befinden, braucht jede auszuliefernde Position mindestens eine Einteilung",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die Einteilung enthält Versand- und Beschaffungsdaten. Da sich der Liefertermin und die Auftragsmenge in der Einteilung befinden, braucht jede auszuliefernde Position mindestens eine Einteilung",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Die Einteilung enthält Versand- und Beschaffungsdaten. Da sich der Liefertermin und die Auftragsmenge in der Einteilung befinden, hat jede auszuliefernde Position höchstens eine Einteilung",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Die Einteilung enthält Versand- und Beschaffungsdaten. Da sich der Liefertermin und die Auftragsmenge in der Einteilung befinden, hat jede auszuliefernde Position maximal eine Einteilung",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 209,
+   "nr": 209,
+   "frage": "Welche Aussagen beschreiben zutreffend die Nutzung einer Auslieferung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Auslieferung dient als wichtiger Beleg für die Planung, Bearbeitung und Überwachung von Versandaktivitäten",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Für Bearbeitung und Pflege von Auslieferungen ist eine Verkaufsorganisation zuständig",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Im Gegensatz zum Verkaufsbeleg enthält die Auslieferung Einteilungen",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Beim Anlegen einer Auslieferung werden wichtige Informationen aus dem Kundenauftrag in die Auslieferung kopiert",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 210,
+   "nr": 210,
+   "frage": "Das Werk ist eine Organisationeinheit der Logistik. Wie erreichen Sie, damit aus einem Werk Waren an Kunden ausgeliefert werden können?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das Werk muss im Customizing des Vertriebs entsprechend als Auslieferungswerk eingerichtet werden",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Das Werk muss im Customizing des Vertriebs entsprechend als Betriebswerk eingerichtet werden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Das Werk muss im Customizing des Vertriebs entsprechend als Produktionswerk eingerichtet werden",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 211,
+   "nr": 211,
+   "frage": "Wie wird im SAP-Standardsystem die Rücknahme der Konsignationsentnahme vorgenommen und welche Auswirkungen hat das?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Rücknahme der Konsignationsentnahme kann mit der Verkaufsbelegart KR abgewickelt werden. Durch den Wareneingang wird der Sonderbestand beim Kunden wieder aufgebaut. Auf Basis der Konsignationsretoure wird eine Gutschrift erzeugt",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Die Konsignationsentnahme kann mit der Verkaufsbelegart KBR abgewickelt werden. Durch den Wareneingang wird der Sonderbestand beim Kunden wieder aufgebaut. Auf Basis der Konsignationsretoure wird eine Gutschrift erzeugt",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Konsignationsentnahme kann mit der Verkaufsbelegart KR abgewickelt werden. Durch den Wareneingang wird der Bestand beim Werk wieder aufgebaut. Auf Basis der Konsignationsretoure wird eine Gutschrift erzeugt",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 212,
+   "nr": 212,
+   "frage": "Welche Elemente können zum Bestimmen eines Positionstyps verwendet werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Verkaufsbelegart",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Positionsverwendung",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Positionstypengruppe",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Positionstyp der übergeordneten Position",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Positionstyp der untergeordneten Position",
+     "richtig": false
+    },
+    {
+     "id": "F",
+     "text": "Positionsgruppe",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 4
+  },
+  {
+   "id": 213,
+   "nr": 213,
+   "frage": "Welche der folgenden Optionen bietet eine Hybridsicht für Kundenaufträge, in der Sie die Differenz zwischen Plan- und Istdaten effektiv visualisieren können?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Kundenaufträge ändern",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Vertriebspläne verwalten",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "SAP-App Erfüllung von Kundenaufträgen",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Vertriebsergebnisse Plan/Ist",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 214,
+   "nr": 214,
+   "frage": "Was können Sie in der Kopiersteuerung pflegen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Positionstypenfindung",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Kundenstammdaten",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Kopierbedingungen",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 215,
+   "nr": 215,
+   "frage": "Entscheiden Sie, ob die folgenden Aussagen Richtig sind!",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Wenn Sie Listung eingerichtet haben, kann Ihr Kunde andere Produkte kaufen, die sich nicht in der Liste für die Listung befinden",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Das System erzeugt bei Verwendung von Naturalrabatt Unterpositionen für das Rabattmaterial im Kundenauftrag",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Wenn Sie die Produktselektion verwenden, erzeugt das System Unterpositionen für das Substitutionsmaterial im Kundenauftrag",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Die Positionstypenfindung für den allgemeinen Wertkontrakt (WK1) erfolgt mithilfe der Positionstypengruppe (VCIT)",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Bei Verwendung von Materialausschluss erzeugt das System Unterpositionen für das Substitutionsmaterial im Kundenauftrag",
+     "richtig": false
+    },
+    {
+     "id": "F",
+     "text": "Bei Verwendung des Szenarios Naturalrabatt mit Dreingabe erhält Ihr Kunde ein zusätzliches Produkt (eine zusätzliche Ware), das kostenlos ist",
+     "richtig": false
+    },
+    {
+     "id": "G",
+     "text": "Wenn Sie Ausschluss eingerichtet haben, kann Ihr Kunde andere Produkte kaufen, die sich nicht auf der Ausschlussliste befinden",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 216,
+   "nr": 216,
+   "frage": "Wenn SAP Extended Warehouse Management (EWM) für die Kommissionierung genutzt werden soll, muss SAP S4/HANA zunächst das Lager bestimmen. Worauf beruht die Auswahl des Lagers?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Werk",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Versandstelle und Lagerort",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Werk und Lagerort",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Werk und Vertriebsweg",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 217,
+   "nr": 217,
+   "frage": "Welche der folgenden Faktoren können vom Prüfumfang zur Bewertung der Bestandsverfügbarkeit bei der Kundenauftragserfassung berücksichtigt werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Materialart",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Reservierungen",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Lieferpriorität des Kunden",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Vorhandene Kundenaufträge",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Bestellungen",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 218,
+   "nr": 218,
+   "frage": "Welche der folgenden Optionen wird in SAP S/4HANA genutzt, um Transaktionen und Analysen zu verbinden und so betriebliches Reporting mit operativen Live-Daten sowie operatives Reporting in Echtzeit zu ermöglichen?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "S4/HANA-Schicht",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "ABAP-Schicht",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "SAP ERP",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 219,
+   "nr": 219,
+   "frage": "Welcher der folgenden Belege bildet die Grundlage für die Ausführung von Kommissionierungsaktivitäten in SAP EWM?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Auslieferungsauftrag",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Lagerauftrag",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Warenausgangsbeleg",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Lageraufgaben",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 220,
+   "nr": 220,
+   "frage": "Entscheiden Sie, ob die folgenden Aussagen falsch sind!",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Um einen Auftrag zu stornieren, ordnen Sie einen Auftragsgrund zu",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Die Incoterms eines Kunden werden vom Warenempfänger abgeleitet",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ein SAP-Geschäftspartner ist einer Partnerrolle eindeutig zugeordnet.",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Ein SAP-Geschäftspartner wird eindeutig einem Geschäftspartnertyp zugeordnet",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 221,
+   "nr": 221,
+   "frage": "Was geschieht, wenn in SAP Extended Warehouse Management (EWM) ein Warenausgang gebucht wird?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das System erstellt automatisch einen SAP-EWM-Lagerauftrag, dadurch wird der Warenausgang in der Bestandsführung gebucht",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die zugehörigen SAP-EWM-Lageraufgaben werden automatisch in Lageraufträgen gebündelt, die daraufhin die Warenausgangsbuchung in der Bestandsführung auslösen",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Das System erstellt automatisch eine SAP-EWM-Auslieferung, die daraufhin die Warenausgangsbuchung in der Bestandsführung auslöst",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Das System erstellt automatisch einen SAP-EWM-Auslieferungsauftrag, der seinerseits den Warenausgang in der Bestandsführung bucht",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 222,
+   "nr": 222,
+   "frage": "Entscheiden Sie, ob die folgenden Aussagen falsch sind!",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Positionstyp legt fest, ob die Standard-Incoterms auf Positionsebene geändert werden können",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Das Wunschlieferdatum eines Auftrags muss manuell festgelegt werden",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sie können das Unvollständigkeitsschema so einrichten, dass das System direkt vom Unvollständigkeitsprotokoll in die verschiedenen Sichten wechselt, in denen die unvollständigen Daten bearbeitet werden können",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Der Positionstyp steuert, ob die Preisfindung durchgeführt werden kann oder nicht",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Sie können den Auftraggeber in einem Auftrag in den Positionsdetails jederzeit ändern",
+     "richtig": true
+    },
+    {
+     "id": "F",
+     "text": "Das Unvollständigkeitsschema enthält immer die folgenden Felder: Kundenreferenz, Währung und Zahlungsbedingungen",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 223,
+   "nr": 223,
+   "frage": "Wie können Sie die Zugabe im Naturalrabatt gewähren?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Naturalrabatt mit Werten aus einer Verkausposition",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Naturalrabatt mit Dreingabe",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Naturalrabatt mit Werten aus einer Tabelle",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Naturalrabatt mit Draufgabe",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 224,
+   "nr": 224,
+   "frage": "Entscheiden Sie, ob die folgenden Aussagen Richtig sind!",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Wenn Sie die Stammdaten nicht nach Sparten differenzieren möchten, müssen Sie Stammdaten für die verschiedenen Sparten anlegen",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Die in Vertriebsprozessen verwendeten Werke werden häufig als Auslieferungswerke bezeichnet",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Wenn eine Kunden-Material-Info für einen Kunden und ein Material definiert ist, werden beim Erfassen von Belegen die entsprechenden Vorschlagswerte anstelle der jeweiligen Werte im Kunden- oder Materialstammsatz verwendet",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Bei der Vorwärtsterminierung wird das Wunschlieferdatum des Kunden als relevantes Lieferdatum angenommen",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Das Customizing von Verkaufsbelegarten umfasst Parameter, mit denen zwischen einer spartenbezogenen und einer spartenübergreifenden Verkaufsabwicklung unterschieden werden kann",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 225,
+   "nr": 225,
+   "frage": "Welcher der folgenden Schritte ist der erste Schritt des Versandprozesses in SAP S/4HANA?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Fakturierung",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Verpackung",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Auslieferungserstellung",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Kommissionierung und Rückmeldung über die Funktionen der Lagerverwaltung",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 226,
+   "nr": 226,
+   "frage": "Entscheiden Sie, ob die folgenden Aussagen Richtig sind!",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Um den Prozess des Anlegens von Fakturen zu beschleunigen, können Sie über die Sammelbearbeitung mehrere Fakturen gleichzeitig anlegen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Die in der Einteilung verwendete Transportdispositionsvorlaufzeit wird von der Versandstelle übernommen",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Wenn Sie Folgebelege für Kundenaufträge anlegen möchten, können Sie dies oft über die Sammelbearbeitung tun. Hierzu wählen Sie alle Belege aus, für die Sie die entsprechenden Folgebelege anlegen möchten, und legen anschließend die Folgebelege an",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Abgesehen von Effizienz und Geschwindigkeit besteht ein weiterer Vorteil der Sammelbearbeitung darin, dass automatisch ermittelt wird, ob mehrere Referenzbelege zu weniger (oder mehr) Folgebelegen führen sollen",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "In SAP S/4HANA ist die Verwendung von Anfragen und Angeboten als Presales-Belege für den Vertriebsprozess obligatorisch",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 227,
+   "nr": 227,
+   "frage": "Welche Aussage trifft auf den Konsignationsprozess zu?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Das Material in einem Konsignationslagerbestand ist Eigentum des Kunden",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Sie fakturieren eine Konsignationsbeschickung an den Kunden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "In einem Konsignationsentnahmeprozess legen Sie eine Lieferung an, buchen den Warenausgang und senden dem Kunden eine Rechnung",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 228,
+   "nr": 228,
+   "frage": "Welche Technik wird für die Materialfindung verwendet?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sublimitionstechnik",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Ausschlußtechnik",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Konditionstechnik",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 229,
+   "nr": 229,
+   "frage": "Entscheiden Sie, ob die folgenden Aussagen Richtig sind!",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die Auswahl der Materialart DIEN für Serviceprodukte erleichtert die Datenerfassung",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Beim Stornieren einer Faktura werden eine separate Faktura und ein neuer Buchhaltungsbeleg erzeugt",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Beim Anlegen einer Gut- oder Lastschriftsanforderung wird der Beleg automatisch und sofort fakturiert",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Beim Anlegen des Retourenbelegs werden Sie aufgefordert, eine Gutschrift zu pflegen.",
+     "richtig": false
+    },
+    {
+     "id": "E",
+     "text": "Mit SAP Smart Business können Sie direkt von einem Datenpunkt in einem Diagramm zu der entsprechenden Transaktion für die Lösung des Problems springen",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 230,
+   "nr": 230,
+   "frage": "Welche Elemente können für die Findung des Einteilungstyps verwendet werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Positionsverwendung",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Dispositionsmerkmal",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Positionstypengruppe",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Positionstyp",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 231,
+   "nr": 231,
+   "frage": "Welche Aussage für Mengenkontrakte ist richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Der Mengenkontrakt erfordert einen Kontraktabruf",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Der Kontrakt enthält keine Einteilungen und damit auch keine Liefermengen",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Der Mengenkontrakt enthält feste Liefertermine und Mengen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 232,
+   "nr": 232,
+   "frage": "Nennen Sie Substitutionsstrategien für die Materialfindung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "manuelle Substitution",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "teilautomatische Substitution",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "automatische Substitution",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 233,
+   "nr": 233,
+   "frage": "Wie viele Substitutionsstrategien gibt es für die Materialfindung?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Drei",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Eins",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Zwei",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Es gibt keine Festlegung dazu",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 234,
+   "nr": 234,
+   "frage": "Welche Informationen können Sie über den Belegfluss erhalten?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Zeigt auf Positionsebene die Mengen und Werte",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Enthält Informationen darüber, was aus dem Zielbeleg in den Quellbeleg übernommen wurde",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Enthält Informationen darüber, was aus dem Quellbeleg in den Zielbeleg übernommen wurde",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 235,
+   "nr": 235,
+   "frage": "Welche Möglichkeiten haben Sie, um die Liste der Produkte, die Sie mit einem Wertkontrakt kaufen können, einzuschränken?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Sie können einen Sortimentsbaustein oder eine Produkthierarchie zuordnen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Sie können einen Sortimentsbaustein und eine Produkthierarchie zuordnen",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Sie müssen einen Sortimentsbaustein und eine Produkthierarchie zuordnen",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Sie können einen Sortimentsbaustein oder nur eine Produkthierarchie zuordnen",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 236,
+   "nr": 236,
+   "frage": "Welche der folgenden Aussagen zum Lieferplan ist richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Im Lieferplan sind bereits feste Liefertermine und Liefermengen definiert",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Ein Lieferplan erfordert einen Lieferabruf",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Im Lieferplan sehen Sie nur die Zielmenge und nicht die bereits gelieferte Menge",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 237,
+   "nr": 237,
+   "frage": "Entscheiden Sie, ob die folgenden Aussagen Richtig sind!",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Beim Sichern einer Faktura erzeugt das System alle erforderlichen Belege für das Rechnungswesen",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Sie können nur eine Auslieferung mit Bezug auf einen Einzelauftrag anlegen",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Jede Einteilung eines Verkaufsbelegs kann zu einer Position im Lieferbeleg werden",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Die Stammdaten von Kunden und Lieferanten werden in SAP S/4HANA über Geschäftspartner- Stammdaten verwaltet",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Lageraufgaben werden in Lagerressourcen zusammengefasst",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 238,
+   "nr": 238,
+   "frage": "Welche der folgenden Aussagen sind korrekt?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Allgemeine Daten sind für den Vertrieb und die Buchhaltung relevant. Sie gelten für Bewertungskreise innerhalb eines Mandanten",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Wenn eine Kunden-Material-Info für einen Kunden und ein Material definiert ist, werden beim Erfassen von Belegen die entsprechenden Vorschlagswerte anstelle der jeweiligen Werte im Kunden- oder Materialstammsatz verwendet, wenn dort keine gültigen Einträge gefunden wurden",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Die Preisfindung (d.h. die Ermittlung der relevanten Preise, Steuern, Rabatte usw.) erfolgt im Modul SD generell automatisch",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Die Verbindung zwischen einem Geschäftspartner und anderen Komponenten wird durch ein Rollenkonzept erzielt",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Eine Geschäftspartnerrolle entspricht einem Geschäftskontext, in dem ein Geschäftspartner auftreten kann",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 239,
+   "nr": 239,
+   "frage": "Entscheiden Sie, ob die folgenden Aussagen falsch sind!",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Beim Speichern des Sofortauftrags wird dann automatisch eine Auslieferung der Lieferungsart BV angelegt und ein Dokument ausgedruckt, das dem Kunden als Rechnung mitgegeben werden kann",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Ein Einteilungstyp wird nicht verwendet, wenn Sie keine Ware ausliefern",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Jeder Verkaufsbeleg kann mit Bezug auf einen vorhandenen Verkaufsbeleg angelegt werden",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "In einem Partnerrollenschema können Mitarbeiter in Ihrem eigenen Unternehmen Partnerrollen der Partnerart Personal übernehmen",
+     "richtig": true
+    },
+    {
+     "id": "E",
+     "text": "Für einen Einteilungstyp ist immer ein Positionstyp erforderlich",
+     "richtig": true
+    },
+    {
+     "id": "F",
+     "text": "Im Customizing können Sie das Feld Dialog Unvollständigkeit konfigurieren, über das Sie steuern können, ob unvollständige Verkaufsbelege gesichert werden",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 3
+  },
+  {
+   "id": 240,
+   "nr": 240,
+   "frage": "Welche der folgenden Partnerrollen gilt für einen Kunden, der die Rechnung erhält?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Warenempfänger",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Auftraggeber",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "Rechnungsempfänger",
+     "richtig": true
+    },
+    {
+     "id": "D",
+     "text": "Regulierer",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 241,
+   "nr": 241,
+   "frage": "Bringen Sie den Ablauf der Kundeneinzelfertigung vom Kundenauftrag bis zum Fertigungsauftrag in die richtige Reihenfolge.",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ein Kundenauftrag wird an die Disposition übergeben. Aus dem Kundenauftrag wird ein Kundeneinzelbedarf erzeugt. Die Materialbedarfsplanung (MRP) erzeugt automatisch einen Planauftrag für das Material. Der Fertigungsauftrag wird angelegt, indem der Planauftrag für das Endprodukt umgewandelt wird. Das System überträgt die bestätigte Menge und das Materialbereitstellungsdatum aus dem Fertigungsauftrag in den Kundenauftrag",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Aus dem Kundenauftrag wird ein Kundeneinzelbedarf erzeugt. Ein Kundeneinzelbedarf wird an die Disposition übergeben. Die Materialbedarfsplanung (MRP) erzeugt automatisch einen Planauftrag für das Material. Der Fertigungsauftrag wird angelegt, indem der Planauftrag für das Endprodukt umgewandelt wird. Das System überträgt die bestätigte Menge und das Materialbereitstellungsdatum aus dem Fertigungsauftrag in den Kundenauftrag",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 242,
+   "nr": 242,
+   "frage": "Welche Aussagen zum Wertkontrakt (Verkaufsbelegart WK1) sind richtig?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Ein Wertkontrakt enthält feste Liefertermine und Mengen",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Der Wertkontrakt erfordert Kontraktabruf",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Der Wertkontrakt kann nicht auf bestimmte Produkte beschränkt werden",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Im Wertkontrakt wird festgelegt, dass Ihr Kunde im vereinbarten Zeitraum Waren und Dienstleistungen zu einem festen Gesamtbetrag (Zielwert) abnimmt",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 2
+  },
+  {
+   "id": 243,
+   "nr": 243,
+   "frage": "Welche der folgenden Optionen enthält eine Sammlung von Einstellungen, die festlegt, welche Bedarfe geprüft werden und wie sie von der Rückstandsbearbeitung (BOP) behandelt werden?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "BOP-Segment",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "BOP-Variante",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "BOP-Lauf",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1
+  },
+  {
+   "id": 244,
+   "nr": 244,
+   "frage": "Entscheiden Sie, ob die folgenden Aussagen falsch sind!",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Jeder Vertriebsbeleg kann mehreren Vertriebsbereichen zugeordnet werden",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Ein Benutzer kann die Startseite von SAP Fiori Launchpad standardmäßig personalisieren",
+     "richtig": true
+    },
+    {
+     "id": "C",
+     "text": "Ein Buchungskreis ist die kleinste Organisationseinheit der Finanzbuchhaltung",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 2
+  }
+ ]
+}
