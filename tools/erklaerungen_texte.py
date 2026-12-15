@@ -116,7 +116,7 @@ E[15] = dict(ref=[("S46000",158),("S46000",172)],
  C="Falsch. Das Bearbeiten von Zahlungsbedingungen ist keine Aufgabe dieser Monitoring-App.",
  D="Richtig. Die App zeigt Aufträge, deren Erfüllung gefährdet ist, und hebt kritische Phasen hervor.",
  E="Richtig. Sie zeigt Hindernisse wie Liefer- oder Fakturasperren und unterstützt beim Beheben.",
- hinweis="In der Excel ist in Spalte H zusätzlich „Überwachung von Fakturen“ mit X markiert; die Spalten F, G und K und der Hinweis „2 richtige Antworten“ werten sie als falsch. Das Lerntool folgt dieser Mehrheit.",
+ hinweis="In der Excel ist in Spalte H zusätzlich „Überwachung von Fakturen“ mit X markiert. Das Buch (S46000 S. 158) bestätigt die Wertung der übrigen Spalten: Die App dient zum Überwachen von Aufträgen in kritischen Phasen und zum Beheben von Hindernissen wie Sperren, nicht zur Fakturaüberwachung.",
  frage="Welche typischen Hindernisse können die Erfüllung eines Kundenauftrags blockieren?")
 
 E[16] = dict(ref=[("S46000",18),("S46000",41)],
@@ -255,7 +255,7 @@ E[34] = dict(ref=[("S46001",36)],
  C="Falsch. Ein Positionsvorschlag schlägt Materialien vor, aber keine Werke.",
  D="Richtig. Die Kunden-Material-Info hat die höchste Priorität.",
  E="Richtig. Der Kundenstamm des Warenempfängers kommt an zweiter Stelle.",
- hinweis="Der Fragetext in der Excel spricht von 2 richtigen Antworten, markiert sind aber 3. Das Buch nennt genau diese drei Quellen; das Lerntool folgt der Markierung.",
+ hinweis="Der Fragetext in der Excel spricht von 2 richtigen Antworten, markiert sind aber 3. Das Buch (S46001 S. 36) bestätigt die drei Markierungen: Kunden-Material-Info, Kundenstamm des Warenempfängers und Materialstamm, in dieser Reihenfolge.",
  frage="In welcher Reihenfolge prüft das System die drei Quellen für das Auslieferungswerk?")
 
 E[35] = dict(ref=[("S46000",17),("S4605",35)],

@@ -438,7 +438,7 @@
     "E": "Richtig. Sie zeigt Hindernisse wie Liefer- oder Fakturasperren und unterstützt beim Beheben."
    },
    "offeneFrage": "Welche typischen Hindernisse können die Erfüllung eines Kundenauftrags blockieren?",
-   "hinweis": "In der Excel ist in Spalte H zusätzlich „Überwachung von Fakturen“ mit X markiert; die Spalten F, G und K und der Hinweis „2 richtige Antworten“ werten sie als falsch. Das Lerntool folgt dieser Mehrheit."
+   "hinweis": "In der Excel ist in Spalte H zusätzlich „Überwachung von Fakturen“ mit X markiert. Das Buch (S46000 S. 158) bestätigt die Wertung der übrigen Spalten: Die App dient zum Überwachen von Aufträgen in kritischen Phasen und zum Beheben von Hindernissen wie Sperren, nicht zur Fakturaüberwachung."
   },
   {
    "nr": 16,
@@ -954,7 +954,7 @@
     "E": "Richtig. Der Kundenstamm des Warenempfängers kommt an zweiter Stelle."
    },
    "offeneFrage": "In welcher Reihenfolge prüft das System die drei Quellen für das Auslieferungswerk?",
-   "hinweis": "Der Fragetext in der Excel spricht von 2 richtigen Antworten, markiert sind aber 3. Das Buch nennt genau diese drei Quellen; das Lerntool folgt der Markierung."
+   "hinweis": "Der Fragetext in der Excel spricht von 2 richtigen Antworten, markiert sind aber 3. Das Buch (S46001 S. 36) bestätigt die drei Markierungen: Kunden-Material-Info, Kundenstamm des Warenempfängers und Materialstamm, in dieser Reihenfolge."
   },
   {
    "nr": 35,
