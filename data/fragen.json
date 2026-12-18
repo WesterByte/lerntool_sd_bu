@@ -7113,6 +7113,149 @@
     }
    ],
    "anzahlRichtig": 2
+  },
+  {
+   "id": 245,
+   "nr": 245,
+   "frage": "Welche der folgenden Aussagen trifft auf die Kommissionierung in einem mit SAP Extended Warehouse Management (EWM) verwalteten Lager zu?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Die mit SAP EWM zu kommissionierende Menge wird dem Kundenauftrag entnommen",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Bei der Warenausgangsbuchung in SAP EWM werden die dazugehörigen Lageraufgaben automatisch bestätigt.",
+     "richtig": false
+    },
+    {
+     "id": "C",
+     "text": "SAP-EWM-Auslieferungsaufträge werden in Lageraufgaben gebündelt, auf deren Grundlage die Arbeitslast der Lagerressourcen gesteuert wird.",
+     "richtig": false
+    },
+    {
+     "id": "D",
+     "text": "Wenn eine Auslieferung für die Kommissionierung relevant ist, werden die dazugehörigen Einzelheiten an SAP EWM übermittelt, wo ein Auslieferungsauftrag erstellt wird.",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1,
+   "quelle": "Ergänzung (SD allgemein 2, Nr. 55)"
+  },
+  {
+   "id": 246,
+   "nr": 246,
+   "frage": "Im SAP EWM (Extended Warehouse Management) wird ein Auslieferungsauftrag zu der Lieferung angelegt. Richtig oder Falsch?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Richtig",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Falsch",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1,
+   "quelle": "Ergänzung (SD allgemein 2, Nr. 87)"
+  },
+  {
+   "id": 247,
+   "nr": 247,
+   "frage": "Ein Auslieferungsauftrag enthält alle erforderlichen Daten zum Auslösen und Überwachen des vollständigen Auslieferungsprozesses. Richtig oder Falsch?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Richtig",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Falsch",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1,
+   "quelle": "Ergänzung (SD allgemein 2, Nr. 91)"
+  },
+  {
+   "id": 248,
+   "nr": 248,
+   "frage": "Die Preisfindung (d. h. die Ermittlung der relevanten Preise, Steuern, Rabatte usw.) erfolgt in den meisten Verkaufsbelegen automatisch. Richtig oder Falsch?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Richtig",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Falsch",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1,
+   "quelle": "Ergänzung (SD allgemein 2, Nr. 112)"
+  },
+  {
+   "id": 249,
+   "nr": 249,
+   "frage": "Da Versandstellen von entscheidender Bedeutung für den Prozess sind, versucht das System, die richtige Versandstelle für den jeweiligen Kundenauftrag automatisch zu ermitteln. Richtig oder Falsch?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Richtig",
+     "richtig": false
+    },
+    {
+     "id": "B",
+     "text": "Falsch",
+     "richtig": true
+    }
+   ],
+   "anzahlRichtig": 1,
+   "quelle": "Ergänzung (SD allgemein 2, Nr. 123)"
+  },
+  {
+   "id": 250,
+   "nr": 250,
+   "frage": "Die Routenfindung kann automatisch für jede lieferrelevante Position im Verkaufsbeleg erfolgen. Richtig oder Falsch?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Richtig",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Falsch",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1,
+   "quelle": "Ergänzung (SD allgemein 2, Nr. 125)"
+  },
+  {
+   "id": 251,
+   "nr": 251,
+   "frage": "Das System muss die Versandstelle und die Route für jede einzelne Position im Verkaufsbeleg ermitteln, bevor die entsprechenden Zeitbausteine für die Terminierung verwendet werden können. Richtig oder Falsch?",
+   "antworten": [
+    {
+     "id": "A",
+     "text": "Richtig",
+     "richtig": true
+    },
+    {
+     "id": "B",
+     "text": "Falsch",
+     "richtig": false
+    }
+   ],
+   "anzahlRichtig": 1,
+   "quelle": "Ergänzung (SD allgemein 2, Nr. 128)"
   }
  ]
 }
