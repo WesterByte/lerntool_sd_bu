@@ -244,7 +244,9 @@
     window.scrollTo(0, 0);
     document.body.classList.toggle("im-test", seite === "pruefung");
     navMarkieren(seite === "erklaerungen" ? "erklaerungen" :
-      seite === "fokus" || (seite === "lernen" && lern && lern.fokus) ? "fokus" : "start");
+      seite === "fokus" || (seite === "lernen" && lern && lern.fokus) ||
+      (seite === "pruefung" && speicher.laufend && speicher.laufend.fokus) ||
+      (seite === "ergebnis" && speicher.ergebnis && speicher.ergebnis.fokus) ? "fokus" : "start");
     if (seite === "erklaerungen") return seiteErklaerungen(teile[1] || "");
     if (seite === "fokus") return seiteFokus();
     if (seite === "lernen") return seiteLernen();
@@ -322,7 +324,7 @@
         letzte.map(function (p) {
           var v = p.prozent >= GRENZE_AUSZEICHNUNG ? '<span class="chip ok">Auszeichnung</span>' :
             p.prozent >= GRENZE_BESTANDEN ? '<span class="chip ok">bestanden</span>' : '<span class="chip bad">nicht bestanden</span>';
-          return "<tr><td>" + datumFormat(p.datum) + '</td><td class="num">' + p.punkte + "/" + p.gesamt + " (" + p.prozent + " %)</td><td>" + v + "</td></tr>";
+          return "<tr><td>" + datumFormat(p.datum) + (p.fokus ? ' <span class="chip fokus">Fokus</span>' : "") + '</td><td class="num">' + p.punkte + "/" + p.gesamt + " (" + p.prozent + " %)</td><td>" + v + "</td></tr>";
         }).join("") + "</tbody></table>" +
         (speicher.ergebnis ? '<p style="margin:12px 0 0"><a href="#/ergebnis">Letzte Auswertung ansehen</a></p>' : "") + "</div>";
     }
@@ -527,15 +529,17 @@
   }
 
   // ---------- Prüfungssimulation ----------
-  function pruefungStarten() {
-    var auswahl = mischen(FRAGEN).slice(0, Math.min(PRUEFUNG_FRAGEN, FRAGEN.length));
+  // fokus = true: alle Fragen aus data/fokus.json (FOKUS muss geladen sein), gleiche Zeit und Regeln
+  function pruefungStarten(fokus) {
+    var pool = fokus ? FRAGEN.filter(function (q) { return FOKUS && FOKUS.nachKey[q.key]; }) : FRAGEN;
+    var auswahl = mischen(pool).slice(0, fokus ? pool.length : Math.min(PRUEFUNG_FRAGEN, pool.length));
     var ordnung = {}, antworten = {};
     auswahl.forEach(function (q) { ordnung[q.key] = reihenfolge(q, speicher.einstellungen.mischen); antworten[q.key] = []; });
     var jetzt = Date.now();
     speicher.laufend = {
       keys: auswahl.map(function (q) { return q.key; }),
       ordnung: ordnung, antworten: antworten, markiert: {},
-      start: jetzt, ende: jetzt + PRUEFUNG_MINUTEN * 60 * 1000, index: 0
+      start: jetzt, ende: jetzt + PRUEFUNG_MINUTEN * 60 * 1000, index: 0, fokus: !!fokus
     };
     speichern();
   }
@@ -564,9 +568,9 @@
     var ende = Math.min(Date.now(), l.ende);
     speicher.ergebnis = {
       datum: Date.now(), punkte: punkte, gesamt: gesamt, prozent: prozent,
-      dauer: ende - l.start, zeitAbgelaufen: !!zeitAbgelaufen, details: details
+      dauer: ende - l.start, zeitAbgelaufen: !!zeitAbgelaufen, details: details, fokus: !!l.fokus
     };
-    speicher.pruefungen.push({ datum: Date.now(), punkte: punkte, gesamt: gesamt, prozent: prozent });
+    speicher.pruefungen.push({ datum: Date.now(), punkte: punkte, gesamt: gesamt, prozent: prozent, fokus: !!l.fokus });
     if (speicher.pruefungen.length > 50) speicher.pruefungen = speicher.pruefungen.slice(-50);
     speicher.laufend = null;
     speichern();
@@ -604,7 +608,7 @@
         return '<button class="' + c + '" data-i="' + i + '" aria-label="Frage ' + (i + 1) + '">' + (i + 1) + "</button>";
       }).join("") + '</div><p class="small muted" style="margin:8px 0 0">Blau = beantwortet, gelber Strich = markiert</p>' : "") +
       '<div class="btn-row" style="margin-top:12px"><button class="btn danger" id="abgeben">Prüfung abgeben</button>' +
-      '<a class="btn" href="#/">Pausieren (Zeit läuft weiter)</a></div></div>';
+      '<a class="btn" href="' + (l.fokus ? "#/fokus" : "#/") + '">Pausieren (Zeit läuft weiter)</a></div></div>';
     $app.innerHTML = html;
 
     function gehe(i) { l.index = i; speichern(); seitePruefung(); window.scrollTo(0, 0); }
@@ -656,14 +660,17 @@
     var liste = filter === "falsch" ? falsch : e.details;
     var benoetigt = Math.ceil(e.gesamt * GRENZE_BESTANDEN / 100);
 
+    if (e.fokus && !FOKUS) fokusLaden().then(function () { if (location.hash === "#/ergebnis") seiteErgebnis(); }, function () {});
     var html = '<div class="card result-head">' +
+      (e.fokus ? '<p class="chip fokus">Fokus-Prüfung</p>' : "") +
       (e.zeitAbgelaufen ? '<p class="chip hint">Die Zeit ist abgelaufen – die Prüfung wurde automatisch abgegeben.</p>' : "") +
       '<p class="big">' + String(e.prozent).replace(".", ",") + " %</p>" + verdict +
       "<p>" + e.punkte + " von " + e.gesamt + " Punkten · zum Bestehen nötig: " + benoetigt + "</p>" +
       '<p class="small muted">Bearbeitungszeit ' + zeitFormat(e.dauer) + " · " + datumFormat(e.datum) + "</p>" +
       '<div class="btn-row" style="justify-content:center">' +
       (falsch.length ? '<button class="btn primary" id="falsch-lernen">Falsche Fragen lernen (' + falsch.length + ")</button>" : "") +
-      '<button class="btn" id="neu">Neue Prüfung</button><a class="btn" href="#/">Startseite</a></div></div>';
+      '<button class="btn" id="neu">Neue ' + (e.fokus ? "Fokus-" : "") + "Prüfung</button>" +
+      (e.fokus ? '<a class="btn" href="#/fokus">Zurück zu Fokus</a>' : '<a class="btn" href="#/">Startseite</a>') + "</div></div>";
 
     html += '<div class="card"><h2>Auswertung</h2>' +
       '<div class="tabs"><button data-f="falsch" aria-pressed="' + (filter === "falsch") + '">Falsch (' + falsch.length + ")</button>" +
@@ -680,6 +687,8 @@
         (d.korrekt ? '<span class="chip ok">richtig</span>' : '<span class="chip bad">' + (d.gewaehlt.length ? "falsch" : "nicht beantwortet") + "</span>") +
         hinweisChip(q) + '<span class="small">(Nr. ' + q.nr + ")</span></div>" +
         '<div class="q-text">' + esc(q.frage) + "</div>" + antwortenHtml(q, d.ordnung, d.gewaehlt, "aufloesung") +
+        (e.fokus && FOKUS && FOKUS.nachKey[d.key] && FOKUS.nachKey[d.key].hinweis ?
+          '<div class="fokus-hinweis"><b>Hinweis zur Prüfung:</b> ' + esc(FOKUS.nachKey[d.key].hinweis) + "</div>" : "") +
         (erklaerungZu(q) ? erklaerungHtml(q, erklaerungZu(q), d.ordnung, { aufklappbar: true }) : "") + "</div>";
     }).join("") + "</div>";
     $app.innerHTML = html;
@@ -696,8 +705,15 @@
       if (ziel) ziel.scrollIntoView({ behavior: "smooth", block: "start" });
     };
     var fl = document.getElementById("falsch-lernen");
-    if (fl) fl.onclick = function () { lernSitzungStarten(falsch.map(function (d) { return d.key; })); location.hash = "#/lernen"; };
-    document.getElementById("neu").onclick = function () { pruefungStarten(); location.hash = "#/pruefung"; };
+    if (fl) fl.onclick = function () {
+      (e.fokus ? fokusLaden() : Promise.resolve()).then(function () {
+        lernSitzungStarten(falsch.map(function (d) { return d.key; }), e.fokus); location.hash = "#/lernen";
+      }, ladeFehler);
+    };
+    document.getElementById("neu").onclick = function () {
+      var p = e.fokus ? fokusLaden() : Promise.resolve();
+      p.then(function () { pruefungStarten(e.fokus); location.hash = "#/pruefung"; }, ladeFehler);
+    };
   }
 
   // ---------- Erklärungen ----------
@@ -828,7 +844,16 @@
     var z = zaehlen(keys);
     var schwierig = keys.filter(function (k) { var f = speicher.fortschritt[k]; return f && f.falsch > 0 && f.box < GELERNT_AB_BOX; }).length;
 
-    var html = '<div class="card"><h1>Fokus · ' + n + " Prüfungsfragen</h1>" +
+    var laufend = speicher.laufend;
+    var letzte = speicher.pruefungen.filter(function (p) { return p.fokus; }).slice(-5).reverse();
+    var html = "";
+    if (laufend) {
+      html += '<div class="card" style="border-color:var(--primary)"><h2>Laufende ' + (laufend.fokus ? "Fokus-" : "") + "Prüfung</h2>" +
+        '<p>Restzeit: <b>' + zeitFormat(laufend.ende - Date.now()) + "</b> · " +
+        Object.keys(laufend.antworten).filter(function (k) { return laufend.antworten[k].length; }).length + " von " + laufend.keys.length + " beantwortet</p>" +
+        '<a class="btn primary" href="#/pruefung">Prüfung fortsetzen</a></div>';
+    }
+    html += '<div class="card"><h1>Fokus · ' + n + " Prüfungsfragen</h1>" +
       '<p class="muted">Die Fragen aus der Prüfung „' + esc(FOKUS.quelle) + "“. Der Lernstand ist derselbe wie im normalen Lernmodus.</p>" +
       '<div class="stats">' +
       '<div class="stat"><b>' + n + "</b><span>Fragen</span></div>" +
@@ -838,7 +863,7 @@
       fortschrittsBalken(z, n) +
       '<p class="small muted" style="margin-top:8px">Eine Frage gilt als gelernt, wenn du sie ' + GELERNT_AB_BOX + "× hintereinander richtig beantwortet hast.</p></div>";
 
-    html += '<div class="card"><h2>Lernmodus · Fokus</h2><p class="muted">Karten durchgehen mit sofortigem Feedback, nur mit diesen ' + n +
+    html += '<div class="mode-grid"><div class="card"><h2>Lernmodus · Fokus</h2><p class="muted">Karten durchgehen mit sofortigem Feedback, nur mit diesen ' + n +
       " Fragen. Falsch beantwortete Fragen kommen kurz danach und beim nächsten Mal zuerst wieder. Wo die Frage in der Prüfung anders gestellt war, steht nach dem Prüfen ein Hinweis.</p>" +
       '<label class="small muted" for="filter">Welche Karten?</label>' +
       '<select id="filter" style="width:100%;margin:4px 0 10px">' +
@@ -846,7 +871,20 @@
       '<option value="schwierig">Nur bisher falsch beantwortete (' + schwierig + ")</option>" +
       '<option value="neu">Nur neue (' + z.neu + ")</option>" +
       '<option value="alle">Alle Karten (' + n + ")</option></select>" +
-      '<button class="btn primary" id="start-lernen">Lernen starten</button></div>';
+      '<button class="btn primary" id="start-lernen">Lernen starten</button></div>' +
+      '<div class="card"><h2>Prüfungssimulation · Fokus</h2><p class="muted">Alle ' + n + " Fragen in zufälliger Reihenfolge, " + PRUEFUNG_MINUTEN +
+      " Minuten. Nur vollständig richtige Antworten zählen. Bestanden ab " + GRENZE_BESTANDEN + " %, mit Auszeichnung ab " + GRENZE_AUSZEICHNUNG + " %.</p>" +
+      '<button class="btn primary" id="start-pruefung">' + (laufend ? "Neue Prüfung starten" : "Prüfung starten") + "</button></div></div>";
+
+    if (letzte.length) {
+      html += '<div class="card" style="margin-top:16px"><h2>Letzte Fokus-Prüfungen</h2><table class="list"><tbody>' +
+        letzte.map(function (p) {
+          var v = p.prozent >= GRENZE_AUSZEICHNUNG ? '<span class="chip ok">Auszeichnung</span>' :
+            p.prozent >= GRENZE_BESTANDEN ? '<span class="chip ok">bestanden</span>' : '<span class="chip bad">nicht bestanden</span>';
+          return "<tr><td>" + datumFormat(p.datum) + '</td><td class="num">' + p.punkte + "/" + p.gesamt + " (" + p.prozent + " %)</td><td>" + v + "</td></tr>";
+        }).join("") + "</tbody></table>" +
+        (speicher.ergebnis && speicher.ergebnis.fokus ? '<p style="margin:12px 0 0"><a href="#/ergebnis">Letzte Auswertung ansehen</a></p>' : "") + "</div>";
+    }
     $app.innerHTML = html;
 
     var sel = document.getElementById("filter");
@@ -854,6 +892,10 @@
     document.getElementById("start-lernen").onclick = function () {
       lernSitzungStarten(sel.value, true);
       location.hash = "#/lernen";
+    };
+    document.getElementById("start-pruefung").onclick = function () {
+      var p = laufend ? bestaetigen("Neue Prüfung starten?", "Die laufende Prüfung wird verworfen.", "Neu starten") : Promise.resolve(true);
+      p.then(function (ok) { if (ok) { pruefungStarten(true); location.hash = "#/pruefung"; } });
     };
   }
 

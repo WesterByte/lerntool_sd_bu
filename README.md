@@ -17,8 +17,8 @@ getrennt von anderen Lerntools auf derselben Domain).
   S46000, S46001 und S4605 (Buch, Kapitel, Lektion, Seite), eine kurze Begründung, warum jede
   Antwort richtig oder falsch ist, und eine offene Frage zum Selbst-Beantworten. Im Lernmodus nach
   dem Prüfen und in der Prüfungsauswertung als aufklappbarer Bereich.
-- **Fokus** (Reiter oben): Lernmodus nur mit den 60 Fragen der Prüfung „SD-KU-Prüfung 1“, mit
-  eigenem Lernstand-Überblick. Der Fortschritt ist derselbe wie im normalen Lernmodus. Wo eine Frage
+- **Fokus** (Reiter oben): Lernmodus und Prüfungssimulation (alle 60 Fragen, 90 Minuten, gleiche
+  Regeln) nur mit den Fragen der Prüfung „SD-KU-Prüfung 1“, mit eigenem Lernstand-Überblick. Der Fortschritt ist derselbe wie im normalen Lernmodus. Wo eine Frage
   in der Prüfung abgewandelt war (andere oder weniger Antworten), steht nach dem Prüfen ein Hinweis.
 - Hinweis „X richtige Antworten“ bei Fragen mit mehreren richtigen Antworten.
 - Als App installierbar („Zum Home-Bildschirm“) und offline nutzbar.
