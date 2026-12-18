@@ -19,6 +19,8 @@ Hinweise wie "Auf diese Frage gibt es 2 richtige Antworten" werden aus dem
 Fragetext entfernt (die App zeigt den Hinweis selbst an). Weicht ein solcher
 Hinweis von der Zahl der Markierungen ab, gibt das Skript eine Warnung aus.
 
+Ergänzende Fragen aus tools/ergaenzungen.py werden hinten angehängt.
+
 Bekannte Fehler im Lösungsschlüssel der Excel werden über KORREKTUREN (unten)
 fest korrigiert, damit sie auch nach einem neuen Import erhalten bleiben.
 """
@@ -27,6 +29,9 @@ import re
 import sys
 from datetime import date
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ergaenzungen import ERGAENZUNGEN, als_fragen  # noqa: E402
 
 try:
     import openpyxl
@@ -156,6 +161,12 @@ def main():
             "antworten": f["antworten"],
             "anzahlRichtig": anz,
         })
+
+    belegt = {f["nr"] for f in ausgabe}
+    for e in ERGAENZUNGEN:
+        if e["nr"] in belegt:
+            warnungen.append(f"Ergänzung Nr. {e['nr']} kollidiert mit einer Excel-Frage – bitte in tools/ergaenzungen.py umnummerieren")
+    ausgabe += als_fragen(len(ausgabe) + 1)
 
     daten = {"quelle": quelle.name, "erstellt": date.today().isoformat(), "fragen": ausgabe}
     ziel.parent.mkdir(parents=True, exist_ok=True)

@@ -6438,6 +6438,204 @@
    },
    "offeneFrage": "Wie viele Buchungskreise kann eine Verkaufsorganisation haben?",
    "hinweis": "Gesucht sind die unzutreffenden Aussagen; „Richtig“ heißt hier: die Aussage ist falsch und muss markiert werden."
+  },
+  {
+   "nr": 245,
+   "key": "e5623c07",
+   "fundstellen": [
+    {
+     "buch": "S46000",
+     "kapitel": "Kapitel 2: Ausführen eines Auftragsabwicklungsprozesses in SAP S/4HANA Sales",
+     "lektion": "Der Versandprozess",
+     "seiten": [
+      57
+     ]
+    },
+    {
+     "buch": "S46000",
+     "kapitel": "Kapitel 2: Ausführen eines Auftragsabwicklungsprozesses in SAP S/4HANA Sales",
+     "lektion": "Zusammenfassung des Vertriebsprozesses",
+     "seiten": [
+      79
+     ]
+    }
+   ],
+   "antworten": {
+    "A": "Falsch. EWM arbeitet mit der Auslieferung, nicht mit dem Kundenauftrag; die Kommissioniermenge kommt aus der Lieferung.",
+    "B": "Falsch. Lageraufgaben werden bei der Kommissionierung bestätigt; erst danach wird der Warenausgang gebucht. Die Buchung bestätigt sie nicht nachträglich.",
+    "C": "Falsch. Gebündelt werden Lageraufgaben in Lageraufträgen; die Lageraufträge sind die Arbeitspakete für die Lagerressourcen.",
+    "D": "Richtig. Ist die Auslieferung kommissionierrelevant, gehen ihre Daten an EWM, und dort entsteht ein Auslieferungsauftrag."
+   },
+   "offeneFrage": "In welcher Reihenfolge entstehen Auslieferungsauftrag, Lageraufgaben und Lageraufträge in EWM?",
+   "hinweis": "EWM wird in den Büchern nur am Rande behandelt; die Belegkette Lieferung → Auslieferungsauftrag → Lageraufgaben/Lageraufträge ist allgemeines SAP-Wissen."
+  },
+  {
+   "nr": 246,
+   "key": "1c386a32",
+   "fundstellen": [
+    {
+     "buch": "S46000",
+     "kapitel": "Kapitel 2: Ausführen eines Auftragsabwicklungsprozesses in SAP S/4HANA Sales",
+     "lektion": "Der Versandprozess",
+     "seiten": [
+      57
+     ]
+    },
+    {
+     "buch": "S46000",
+     "kapitel": "Kapitel 2: Ausführen eines Auftragsabwicklungsprozesses in SAP S/4HANA Sales",
+     "lektion": "Zusammenfassung des Vertriebsprozesses",
+     "seiten": [
+      79
+     ]
+    }
+   ],
+   "antworten": {
+    "A": "Richtig. Zur kommissionierrelevanten Lieferung aus SAP S/4HANA wird in EWM ein Auslieferungsauftrag angelegt.",
+    "B": "Falsch. Die Aussage stimmt: Grundlage in EWM ist der Auslieferungsauftrag zur Lieferung."
+   },
+   "offeneFrage": "Aus welchem Beleg in SAP S/4HANA entsteht der EWM-Auslieferungsauftrag?",
+   "hinweis": "EWM wird in den Büchern nur am Rande behandelt (allgemeines SAP-Wissen)."
+  },
+  {
+   "nr": 247,
+   "key": "5f3a52db",
+   "fundstellen": [
+    {
+     "buch": "S46000",
+     "kapitel": "Kapitel 2: Ausführen eines Auftragsabwicklungsprozesses in SAP S/4HANA Sales",
+     "lektion": "Der Versandprozess",
+     "seiten": [
+      57
+     ]
+    },
+    {
+     "buch": "S46000",
+     "kapitel": "Kapitel 2: Ausführen eines Auftragsabwicklungsprozesses in SAP S/4HANA Sales",
+     "lektion": "Zusammenfassung des Vertriebsprozesses",
+     "seiten": [
+      79
+     ]
+    }
+   ],
+   "antworten": {
+    "A": "Richtig. Der Auslieferungsauftrag bündelt in EWM alle Daten, die zum Anstoßen und Überwachen der Auslieferung nötig sind.",
+    "B": "Falsch. Die Aussage stimmt: Der Auslieferungsauftrag ist in EWM der zentrale Beleg für den gesamten Auslieferungsprozess."
+   },
+   "offeneFrage": "Welche Folgebelege erzeugt EWM aus dem Auslieferungsauftrag?",
+   "hinweis": "EWM wird in den Büchern nur am Rande behandelt (allgemeines SAP-Wissen)."
+  },
+  {
+   "nr": 248,
+   "key": "fb5b51aa",
+   "fundstellen": [
+    {
+     "buch": "S46000",
+     "kapitel": "Kapitel 3: Pflegen der Stammdaten in SAP S/4HANA Sales",
+     "lektion": "Konditionsstammdaten für die Preisfindung bearbeiten",
+     "seiten": [
+      121
+     ]
+    }
+   ],
+   "antworten": {
+    "A": "Richtig. In den meisten Verkaufsbelegen ermittelt das System Preise, Steuern und Rabatte automatisch über die Konditionstechnik.",
+    "B": "Falsch. Die Aussage stimmt; je nach Einstellung und Berechtigung lassen sich die Werte zusätzlich manuell ändern."
+   },
+   "offeneFrage": "Woher nimmt die automatische Preisfindung ihre Werte?",
+   "hinweis": "Achtung Wortlaut: „in den meisten Verkaufsbelegen“ stimmt, „generell“ oder „immer“ wäre falsch."
+  },
+  {
+   "nr": 249,
+   "key": "2b44dfbf",
+   "fundstellen": [
+    {
+     "buch": "S46000",
+     "kapitel": "Kapitel 2: Ausführen eines Auftragsabwicklungsprozesses in SAP S/4HANA Sales",
+     "lektion": "Kundenauftragsabwicklung ausführen",
+     "seiten": [
+      41
+     ]
+    },
+    {
+     "buch": "S4605",
+     "kapitel": "Kapitel 2: Einführung",
+     "lektion": "Einführung in den Vertriebsprozess",
+     "seiten": [
+      21
+     ]
+    },
+    {
+     "buch": "S4605",
+     "kapitel": "Kapitel 13: Workshop Verkauf",
+     "lektion": "Workshop Verkauf: Szenario Mitarbeiterverkauf",
+     "seiten": [
+      395
+     ]
+    }
+   ],
+   "antworten": {
+    "A": "Falsch. Laut Lösungsschlüssel stimmt die Aussage so nicht: Die Versandstelle wird nicht für den Auftrag als Ganzes ermittelt, sondern je lieferrelevanter Position.",
+    "B": "Richtig. Die Versandstelle wird automatisch ermittelt, aber auf Positionsebene (aus Versandbedingung, Ladegruppe und Auslieferungswerk), nicht einmal je Kundenauftrag."
+   },
+   "offeneFrage": "Warum kann ein Kundenauftrag Positionen mit unterschiedlichen Versandstellen haben?",
+   "hinweis": "Fangfrage über die Belegebene: Werk, Versandstelle und Route stehen in der Position. Der Lösungsschlüssel der Liste wurde unverändert übernommen."
+  },
+  {
+   "nr": 250,
+   "key": "cfba5fae",
+   "fundstellen": [
+    {
+     "buch": "S4605",
+     "kapitel": "Kapitel 2: Einführung",
+     "lektion": "Einführung in den Vertriebsprozess",
+     "seiten": [
+      21
+     ]
+    },
+    {
+     "buch": "S4605",
+     "kapitel": "Kapitel 13: Workshop Verkauf",
+     "lektion": "Workshop Verkauf: Szenario Mitarbeiterverkauf",
+     "seiten": [
+      395
+     ]
+    }
+   ],
+   "antworten": {
+    "A": "Richtig. Die Route wird wie die Versandstelle je lieferrelevanter Position automatisch ermittelt.",
+    "B": "Falsch. Die Aussage stimmt: Die Routenfindung läuft automatisch auf Positionsebene."
+   },
+   "offeneFrage": "Welche Kriterien nutzt die Routenfindung?",
+   "hinweis": "Die Routenfindung wird in den Büchern nicht im Detail erklärt (allgemeines SAP-Wissen)."
+  },
+  {
+   "nr": 251,
+   "key": "b077ae1c",
+   "fundstellen": [
+    {
+     "buch": "S46001",
+     "kapitel": "Kapitel 2: Analyse des Konzepts einer Available-to-Promise-Prüfung (ATP-Prüfung)",
+     "lektion": "Grundlegendes Verständnis von Available-to-Promise (ATP)",
+     "seiten": [
+      37
+     ]
+    },
+    {
+     "buch": "S4605",
+     "kapitel": "Kapitel 2: Einführung",
+     "lektion": "Einführung in den Vertriebsprozess",
+     "seiten": [
+      21
+     ]
+    }
+   ],
+   "antworten": {
+    "A": "Richtig. Richtzeit und Ladezeit hängen an der Versandstelle, Transportdispositionsvorlaufzeit und Transitzeit an der Route; ohne beide fehlen der Terminierung die Zeiten.",
+    "B": "Falsch. Die Aussage stimmt: Erst mit Versandstelle und Route je Position stehen die Zeitbausteine für die Terminierung fest."
+   },
+   "offeneFrage": "Welcher Zeitbaustein kommt von der Versandstelle, welcher von der Route?",
+   "hinweis": "Die Zeitbausteine werden im Buch nur im Zusammenhang mit der ATP-Prüfung erwähnt (allgemeines SAP-Wissen)."
   }
  ]
 }

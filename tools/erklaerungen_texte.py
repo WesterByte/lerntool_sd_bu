@@ -1806,3 +1806,49 @@ E[244] = dict(ref=[("S4605",31),("S46000",7),("S46000",15)],
  C="Falsch. Die Aussage stimmt: Der Buchungskreis ist die kleinste Einheit mit eigener vollständiger Buchhaltung.",
  hinweis="Gesucht sind die unzutreffenden Aussagen; „Richtig“ heißt hier: die Aussage ist falsch und muss markiert werden.",
  frage="Wie viele Buchungskreise kann eine Verkaufsorganisation haben?")
+
+# ---- Ergänzungen (tools/ergaenzungen.py, Liste SD allgemein 2) ----
+
+E[245] = dict(ref=[("S46000",57),("S46000",79)],
+ A="Falsch. EWM arbeitet mit der Auslieferung, nicht mit dem Kundenauftrag; die Kommissioniermenge kommt aus der Lieferung.",
+ B="Falsch. Lageraufgaben werden bei der Kommissionierung bestätigt; erst danach wird der Warenausgang gebucht. Die Buchung bestätigt sie nicht nachträglich.",
+ C="Falsch. Gebündelt werden Lageraufgaben in Lageraufträgen; die Lageraufträge sind die Arbeitspakete für die Lagerressourcen.",
+ D="Richtig. Ist die Auslieferung kommissionierrelevant, gehen ihre Daten an EWM, und dort entsteht ein Auslieferungsauftrag.",
+ hinweis="EWM wird in den Büchern nur am Rande behandelt; die Belegkette Lieferung → Auslieferungsauftrag → Lageraufgaben/Lageraufträge ist allgemeines SAP-Wissen.",
+ frage="In welcher Reihenfolge entstehen Auslieferungsauftrag, Lageraufgaben und Lageraufträge in EWM?")
+
+E[246] = dict(ref=[("S46000",57),("S46000",79)],
+ A="Richtig. Zur kommissionierrelevanten Lieferung aus SAP S/4HANA wird in EWM ein Auslieferungsauftrag angelegt.",
+ B="Falsch. Die Aussage stimmt: Grundlage in EWM ist der Auslieferungsauftrag zur Lieferung.",
+ hinweis="EWM wird in den Büchern nur am Rande behandelt (allgemeines SAP-Wissen).",
+ frage="Aus welchem Beleg in SAP S/4HANA entsteht der EWM-Auslieferungsauftrag?")
+
+E[247] = dict(ref=[("S46000",57),("S46000",79)],
+ A="Richtig. Der Auslieferungsauftrag bündelt in EWM alle Daten, die zum Anstoßen und Überwachen der Auslieferung nötig sind.",
+ B="Falsch. Die Aussage stimmt: Der Auslieferungsauftrag ist in EWM der zentrale Beleg für den gesamten Auslieferungsprozess.",
+ hinweis="EWM wird in den Büchern nur am Rande behandelt (allgemeines SAP-Wissen).",
+ frage="Welche Folgebelege erzeugt EWM aus dem Auslieferungsauftrag?")
+
+E[248] = dict(ref=[("S46000",121)],
+ A="Richtig. In den meisten Verkaufsbelegen ermittelt das System Preise, Steuern und Rabatte automatisch über die Konditionstechnik.",
+ B="Falsch. Die Aussage stimmt; je nach Einstellung und Berechtigung lassen sich die Werte zusätzlich manuell ändern.",
+ hinweis="Achtung Wortlaut: „in den meisten Verkaufsbelegen“ stimmt, „generell“ oder „immer“ wäre falsch.",
+ frage="Woher nimmt die automatische Preisfindung ihre Werte?")
+
+E[249] = dict(ref=[("S46000",41),("S4605",21),("S4605",395)],
+ A="Falsch. Laut Lösungsschlüssel stimmt die Aussage so nicht: Die Versandstelle wird nicht für den Auftrag als Ganzes ermittelt, sondern je lieferrelevanter Position.",
+ B="Richtig. Die Versandstelle wird automatisch ermittelt, aber auf Positionsebene (aus Versandbedingung, Ladegruppe und Auslieferungswerk), nicht einmal je Kundenauftrag.",
+ hinweis="Fangfrage über die Belegebene: Werk, Versandstelle und Route stehen in der Position. Der Lösungsschlüssel der Liste wurde unverändert übernommen.",
+ frage="Warum kann ein Kundenauftrag Positionen mit unterschiedlichen Versandstellen haben?")
+
+E[250] = dict(ref=[("S4605",21),("S4605",395)],
+ A="Richtig. Die Route wird wie die Versandstelle je lieferrelevanter Position automatisch ermittelt.",
+ B="Falsch. Die Aussage stimmt: Die Routenfindung läuft automatisch auf Positionsebene.",
+ hinweis="Die Routenfindung wird in den Büchern nicht im Detail erklärt (allgemeines SAP-Wissen).",
+ frage="Welche Kriterien nutzt die Routenfindung?")
+
+E[251] = dict(ref=[("S46001",37),("S4605",21)],
+ A="Richtig. Richtzeit und Ladezeit hängen an der Versandstelle, Transportdispositionsvorlaufzeit und Transitzeit an der Route; ohne beide fehlen der Terminierung die Zeiten.",
+ B="Falsch. Die Aussage stimmt: Erst mit Versandstelle und Route je Position stehen die Zeitbausteine für die Terminierung fest.",
+ hinweis="Die Zeitbausteine werden im Buch nur im Zusammenhang mit der ATP-Prüfung erwähnt (allgemeines SAP-Wissen).",
+ frage="Welcher Zeitbaustein kommt von der Versandstelle, welcher von der Route?")

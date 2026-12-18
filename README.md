@@ -55,6 +55,10 @@ H („x“) und K („r“) dafür spricht; Abweichungen zwischen den Spalten me
 Ein Satz „Hinweis: Auf diese Frage gibt es N richtige Antworten“ wird aus dem Fragetext
 entfernt und mit den Markierungen abgeglichen.
 
+Fragen, die nicht in dieser Excel stehen (z. B. aus der Liste „SD allgemein 2“), stehen in
+`tools/ergaenzungen.py` (Nr. 245 ff.) und werden bei jedem Import automatisch hinten angehängt.
+Sie zählen zum Lernmodus und zur Prüfungssimulation, nicht zum Fokus.
+
 Danach `data/fragen.json` committen. Der Lernfortschritt bleibt erhalten, solange der
 Fragetext gleich bleibt. Wenn `app.js` oder `style.css` geändert werden, in `sw.js` die
 Versionsnummer bei `CACHE` erhöhen, damit installierte Apps die neue Version laden.
