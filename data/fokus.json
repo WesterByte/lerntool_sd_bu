@@ -1,0 +1,317 @@
+{
+ "quelle": "SD-KU-Prüfung 1",
+ "fragen": [
+  {
+   "pos": 1,
+   "nr": 18,
+   "key": "5d64a759"
+  },
+  {
+   "pos": 2,
+   "nr": 8,
+   "key": "17954050",
+   "hinweis": "In der Prüfung stand statt „drei Ebenen: Kopf, Position und Einteilung“ die falsche Antwort „Beim Verkauf von Serviceprodukten wird der Warenausgang gegen die Faktura gebucht.“"
+  },
+  {
+   "pos": 3,
+   "nr": 13,
+   "key": "d8821cc2"
+  },
+  {
+   "pos": 4,
+   "nr": 140,
+   "key": "192e8d2c"
+  },
+  {
+   "pos": 5,
+   "nr": 158,
+   "key": "e470ae3c",
+   "hinweis": "In der Prüfung ohne „Ladegruppe“, dort mit 2 richtigen Antworten (Transportgruppe, Verfügbarkeitsprüfung)."
+  },
+  {
+   "pos": 6,
+   "nr": 33,
+   "key": "35de7e50"
+  },
+  {
+   "pos": 7,
+   "nr": 204,
+   "key": "c7d631a7"
+  },
+  {
+   "pos": 8,
+   "nr": 187,
+   "key": "c88b84ae"
+  },
+  {
+   "pos": 9,
+   "nr": 42,
+   "key": "e6b96596"
+  },
+  {
+   "pos": 10,
+   "nr": 156,
+   "key": "1ced3185"
+  },
+  {
+   "pos": 11,
+   "nr": 182,
+   "key": "c943531b"
+  },
+  {
+   "pos": 12,
+   "nr": 179,
+   "key": "bf476bad"
+  },
+  {
+   "pos": 13,
+   "nr": 174,
+   "key": "3f923d39"
+  },
+  {
+   "pos": 14,
+   "nr": 180,
+   "key": "f1076f00"
+  },
+  {
+   "pos": 15,
+   "nr": 87,
+   "key": "03b9ba56",
+   "hinweis": "Achtung: In der Prüfung wurden „Bestandsmenge wird aktualisiert“ und „Fakturavorrat wird aktualisiert“ angekreuzt, der Lösungsschlüssel hier nennt „Wertänderung“ und „Bestandsmenge“. Die Prüfung hatte insgesamt 2 Fehler (einer davon im Verkaufsprozess), daher ist unklar, welche Fassung zählt."
+  },
+  {
+   "pos": 16,
+   "nr": 186,
+   "key": "fdfd5a3d"
+  },
+  {
+   "pos": 17,
+   "nr": 183,
+   "key": "69e8a715"
+  },
+  {
+   "pos": 18,
+   "nr": 170,
+   "key": "bc715c86"
+  },
+  {
+   "pos": 19,
+   "nr": 206,
+   "key": "5d0f3a48"
+  },
+  {
+   "pos": 20,
+   "nr": 17,
+   "key": "d26cddf6"
+  },
+  {
+   "pos": 21,
+   "nr": 14,
+   "key": "19c66b02"
+  },
+  {
+   "pos": 22,
+   "nr": 151,
+   "key": "bc928f38"
+  },
+  {
+   "pos": 23,
+   "nr": 157,
+   "key": "81364edc"
+  },
+  {
+   "pos": 24,
+   "nr": 165,
+   "key": "048e8748"
+  },
+  {
+   "pos": 25,
+   "nr": 101,
+   "key": "0b03d1a4"
+  },
+  {
+   "pos": 26,
+   "nr": 171,
+   "key": "28e84886"
+  },
+  {
+   "pos": 27,
+   "nr": 159,
+   "key": "0f41fa25"
+  },
+  {
+   "pos": 28,
+   "nr": 123,
+   "key": "db3c7e29"
+  },
+  {
+   "pos": 29,
+   "nr": 194,
+   "key": "6f4ad630"
+  },
+  {
+   "pos": 30,
+   "nr": 21,
+   "key": "adc6bfdf"
+  },
+  {
+   "pos": 31,
+   "nr": 172,
+   "key": "ac554371"
+  },
+  {
+   "pos": 32,
+   "nr": 185,
+   "key": "b4adeb0c"
+  },
+  {
+   "pos": 33,
+   "nr": 27,
+   "key": "6f8bc32e"
+  },
+  {
+   "pos": 34,
+   "nr": 178,
+   "key": "5c7442a8"
+  },
+  {
+   "pos": 35,
+   "nr": 50,
+   "key": "1dc5079a"
+  },
+  {
+   "pos": 36,
+   "nr": 188,
+   "key": "401a17dc"
+  },
+  {
+   "pos": 37,
+   "nr": 195,
+   "key": "7789de0d"
+  },
+  {
+   "pos": 38,
+   "nr": 41,
+   "key": "38998b7a",
+   "hinweis": "In der Prüfung stand statt „Materialbestände in alternativen Auslieferungswerken“ die falsche Antwort „Versandbedingung des Kunden“."
+  },
+  {
+   "pos": 39,
+   "nr": 44,
+   "key": "765d56ef"
+  },
+  {
+   "pos": 40,
+   "nr": 3,
+   "key": "a7f68e9e",
+   "hinweis": "Achtung: In der Prüfung lautete die Frage „Wie viele bestätigte Einteilungen …?“, angekreuzt war „Drei“. Die Einteilung zum Wunschlieferdatum hat aber die bestätigte Menge 0, bestätigt sind nur die beiden Einteilungen am 30. Januar und 15. Februar. In dieser Fassung wäre also „Zwei“ richtig; das ist vermutlich der eine Fehler der Prüfung bei den Prüfmechanismen."
+  },
+  {
+   "pos": 41,
+   "nr": 160,
+   "key": "95a3aa6c",
+   "hinweis": "In der Prüfung als Einfachauswahl ohne „für jeden Mandanten“; richtig war dort „unabhängig von Organisationseinheiten“."
+  },
+  {
+   "pos": 42,
+   "nr": 142,
+   "key": "e94dd670"
+  },
+  {
+   "pos": 43,
+   "nr": 189,
+   "key": "05d422fa"
+  },
+  {
+   "pos": 44,
+   "nr": 52,
+   "key": "a07ae153"
+  },
+  {
+   "pos": 45,
+   "nr": 23,
+   "key": "ad545e5d",
+   "hinweis": "In der Prüfung ohne die Antworten zu Konditionen und zu Kopf/Position, dafür die falsche Antwort „Beim Verkauf von Services werden Fakturabelege in der Regel mit Bezug auf Auslieferungen erstellt.“ Dort 2 richtige Antworten."
+  },
+  {
+   "pos": 46,
+   "nr": 184,
+   "key": "ec3d4372"
+  },
+  {
+   "pos": 47,
+   "nr": 6,
+   "key": "277b7f3d"
+  },
+  {
+   "pos": 48,
+   "nr": 5,
+   "key": "8574948c",
+   "hinweis": "In der Prüfung stand statt der Antwort zu mehreren Sparten in einem Auftrag die richtige Antwort „Jede zulässige Kombination aus Verkaufsorganisation und Vertriebsweg wird als Vertriebslinie bezeichnet.“"
+  },
+  {
+   "pos": 49,
+   "nr": 209,
+   "key": "ea5e45e9"
+  },
+  {
+   "pos": 50,
+   "nr": 143,
+   "key": "d01230ef",
+   "hinweis": "In der Prüfung ohne „Liste aller Bestandsbewegungen“, dort mit 2 richtigen Antworten."
+  },
+  {
+   "pos": 51,
+   "nr": 95,
+   "key": "1286db28"
+  },
+  {
+   "pos": 52,
+   "nr": 91,
+   "key": "9b5b156f"
+  },
+  {
+   "pos": 53,
+   "nr": 29,
+   "key": "c5626e04"
+  },
+  {
+   "pos": 54,
+   "nr": 145,
+   "key": "c92aee00"
+  },
+  {
+   "pos": 55,
+   "nr": 34,
+   "key": "d14c0371",
+   "hinweis": "In der Prüfung ohne „Kundenstamm des Warenempfängers“, dort mit 2 richtigen Antworten (Materialstamm, Kunden-Material-Informationsstammsatz)."
+  },
+  {
+   "pos": 56,
+   "nr": 148,
+   "key": "e9d42348",
+   "hinweis": "In der Prüfung statt der Antworten zur Versandstelle und zu unterschiedlichen Warenempfängern die falschen Antworten „Eine Auslieferungsposition kann eine oder mehrere Einteilungen haben“ und „Es ist nicht möglich, eine Auslieferung mit Bezug auf viele Kundenaufträge anzulegen“."
+  },
+  {
+   "pos": 57,
+   "nr": 12,
+   "key": "0568cd3a"
+  },
+  {
+   "pos": 58,
+   "nr": 177,
+   "key": "a8d555f9"
+  },
+  {
+   "pos": 59,
+   "nr": 16,
+   "key": "4ed81e0a",
+   "hinweis": "In der Prüfung stand statt der Antwort zum Einstiegsbildschirm die falsche Antwort „Ein Vertriebsbereich kann mehreren Buchungskreisen zugeordnet werden.“"
+  },
+  {
+   "pos": 60,
+   "nr": 200,
+   "key": "4892c2e7"
+  }
+ ]
+}
