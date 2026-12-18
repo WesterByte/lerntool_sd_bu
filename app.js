@@ -175,6 +175,33 @@
     return SET_ID === "original" && ERKL ? ERKL.nachKey[q.key] || null : null;
   }
 
+  // Fokus: die 60 Fragen einer echten Prüfung (data/fokus.json), Zuordnung über den Schlüssel,
+  // ersatzweise über die Nummer, falls sich der Fragetext in der Excel geändert hat
+  var FOKUS = null;          // {quelle, liste:[{pos, key, hinweis}], nachKey}
+  var fokusLaeuft = null;
+  function fokusLaden() {
+    if (FOKUS) return Promise.resolve(FOKUS);
+    if (fokusLaeuft) return fokusLaeuft;
+    fokusLaeuft = Promise.all([fetch("data/fokus.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }), datenLaden("original")])
+      .then(function (r) {
+        var d = r[0], g = r[1], nachNr = {}, nachKey = {}, liste = [];
+        g.fragen.forEach(function (q) { nachNr[q.nr] = q; });
+        d.fragen.forEach(function (e) {
+          var q = g.nachKey[e.key] || nachNr[e.nr];
+          if (!q || nachKey[q.key]) return;
+          var f = { pos: e.pos, key: q.key, hinweis: e.hinweis || "" };
+          nachKey[q.key] = f; liste.push(f);
+        });
+        return (FOKUS = { quelle: d.quelle || "", liste: liste, nachKey: nachKey });
+      })
+      .catch(function (err) { fokusLaeuft = null; throw err; });
+    return fokusLaeuft;
+  }
+  function fokusZu(q) {
+    return lern && lern.fokus && FOKUS ? FOKUS.nachKey[q.key] || null : null;
+  }
+
   function gespeichertesSet() {
     try { return localStorage.getItem(SET_WAHL_KEY) || "original"; } catch (e) { return "original"; }
   }
@@ -216,8 +243,10 @@
     var seite = teile[0];
     window.scrollTo(0, 0);
     document.body.classList.toggle("im-test", seite === "pruefung");
-    navMarkieren(seite === "erklaerungen" ? "erklaerungen" : "start");
+    navMarkieren(seite === "erklaerungen" ? "erklaerungen" :
+      seite === "fokus" || (seite === "lernen" && lern && lern.fokus) ? "fokus" : "start");
     if (seite === "erklaerungen") return seiteErklaerungen(teile[1] || "");
+    if (seite === "fokus") return seiteFokus();
     if (seite === "lernen") return seiteLernen();
     if (seite === "pruefung") return seitePruefung();
     if (seite === "ergebnis") return seiteErgebnis();
@@ -381,8 +410,10 @@
 
   // ---------- Lernmodus ----------
   var lern = null;
-  function lernSitzungStarten(filter) {
+  // fokus = true: nur die Fragen aus data/fokus.json (Reiter „Fokus“)
+  function lernSitzungStarten(filter, fokus) {
     var pool = FRAGEN.filter(function (q) {
+      if (fokus && !(FOKUS && FOKUS.nachKey[q.key])) return false;
       var s = status(q.key), f = speicher.fortschritt[q.key];
       if (filter === "offen") return s !== "gelernt";
       if (filter === "neu") return s === "neu";
@@ -392,7 +423,7 @@
     });
     // Zuerst Karten mit niedriger Box (falsch/neu), innerhalb gleicher Box zufällig
     var queue = mischen(pool).sort(function (a, b) { return fp(a.key).box - fp(b.key).box; }).map(function (q) { return q.key; });
-    lern = { queue: queue, gesamt: queue.length, beantwortet: 0, richtig: 0, falsch: 0, falschKeys: {}, aktuell: null };
+    lern = { queue: queue, gesamt: queue.length, beantwortet: 0, richtig: 0, falsch: 0, falschKeys: {}, aktuell: null, fokus: !!fokus };
   }
 
   function seiteLernen() {
@@ -410,22 +441,26 @@
     var stChip = s === "neu" ? '<span class="chip">neu</span>' : s === "gelernt" ? '<span class="chip ok">gelernt</span>' :
       '<span class="chip">' + f.box + "/" + GELERNT_AB_BOX + " richtig in Folge</span>";
     var offen = lern.queue.length + (karte.geprueft ? 0 : 1);
+    var fk = fokusZu(q);
+    var heim = lern.fokus ? "#/fokus" : "#/";
 
     $extra.innerHTML = '<span class="small muted">' + offen + " offen</span>";
 
     var html = '<div class="card">' +
-      '<div class="q-meta"><span>Frage ' + q.nr + "</span>" + stChip + hinweisChip(q) +
+      '<div class="q-meta"><span>Frage ' + q.nr + "</span>" +
+      (fk ? '<span class="chip fokus">Prüfung ' + fk.pos + "/" + FOKUS.liste.length + "</span>" : "") + stChip + hinweisChip(q) +
       (q.quelle ? '<span class="small">' + esc(q.quelle) + "</span>" : "") + "</div>" +
       '<div class="q-text">' + esc(q.frage) + "</div>" +
       antwortenHtml(q, karte.ordnung, karte.gewaehlt, karte.geprueft ? "aufloesung" : "auswahl");
     if (karte.geprueft) {
       html += karte.korrekt ? '<div class="feedback ok">Richtig!</div>' :
         '<div class="feedback bad">Leider falsch. Die Karte kommt gleich noch einmal.</div>';
+      if (fk && fk.hinweis) html += '<div class="fokus-hinweis"><b>Hinweis zur Prüfung:</b> ' + esc(fk.hinweis) + "</div>";
       var erkl = erklaerungZu(q);
       if (erkl) html += erklaerungHtml(q, erkl, karte.ordnung, { aufklappbar: true, offen: karte.erklOffen });
     }
     html += '</div><div class="actions-sticky btn-row">' +
-      '<a class="btn" href="#/" id="beenden">Beenden</a>' +
+      '<a class="btn" href="' + heim + '" id="beenden">Beenden</a>' +
       (karte.geprueft ? '<button class="btn primary grow" id="weiter">Weiter</button>' :
         '<button class="btn primary grow" id="pruefen"' + (karte.gewaehlt.length ? "" : " disabled") + ">Antwort prüfen</button>") +
       "</div>" +
@@ -478,17 +513,17 @@
     var falsch = Object.keys(lern.falschKeys);
     var html = '<div class="card result-head"><h1>Sitzung abgeschlossen</h1>';
     if (!lern.gesamt) {
-      html += '<p class="muted">Für diese Auswahl gibt es keine Karten. Wähle auf der Startseite eine andere Auswahl.</p>';
+      html += '<p class="muted">Für diese Auswahl gibt es keine Karten. Wähle ' + (lern.fokus ? "unter Fokus" : "auf der Startseite") + " eine andere Auswahl.</p>";
     } else {
       html += '<p class="big">' + lern.gesamt + "</p><p class=\"muted\">Karten durchgearbeitet</p>" +
         "<p>" + lern.richtig + " Antworten richtig, " + lern.falsch + " falsch.</p>";
     }
     html += '<div class="btn-row" style="justify-content:center">' +
       (falsch.length ? '<button class="btn primary" id="nochmal">Die ' + falsch.length + " schwierigen Karten wiederholen</button>" : "") +
-      '<a class="btn" href="#/">Zur Startseite</a></div></div>';
+      (lern.fokus ? '<a class="btn" href="#/fokus">Zurück zu Fokus</a>' : '<a class="btn" href="#/">Zur Startseite</a>') + "</div></div>";
     $app.innerHTML = html;
     var nb = document.getElementById("nochmal");
-    if (nb) nb.onclick = function () { lernSitzungStarten(falsch); seiteLernen(); };
+    if (nb) nb.onclick = function () { lernSitzungStarten(falsch, lern.fokus); seiteLernen(); };
   }
 
   // ---------- Prüfungssimulation ----------
@@ -771,6 +806,55 @@
         if (z) { z.hidden = false; z.scrollIntoView({ block: "start" }); }
       }
     }
+  }
+
+  // ---------- Fokus ----------
+  function seiteFokus() {
+    if (SET_ID !== "original") {
+      $app.innerHTML = '<p class="muted">Lade Fragen …</p>';
+      setAktivieren("original").then(route, ladeFehler);
+      return;
+    }
+    if (!FOKUS) {
+      $app.innerHTML = '<p class="muted">Lade Fokus-Fragen …</p>';
+      var meinAufruf = location.hash;
+      fokusLaden().then(function () { if (location.hash === meinAufruf) seiteFokus(); }, function (err) {
+        $app.innerHTML = '<div class="card"><h1>Fokus-Fragen konnten nicht geladen werden</h1><p class="muted">' + esc(err.message || err) + "</p></div>";
+      });
+      return;
+    }
+    var keys = FOKUS.liste.map(function (f) { return f.key; });
+    var n = keys.length;
+    var z = zaehlen(keys);
+    var schwierig = keys.filter(function (k) { var f = speicher.fortschritt[k]; return f && f.falsch > 0 && f.box < GELERNT_AB_BOX; }).length;
+
+    var html = '<div class="card"><h1>Fokus · ' + n + " Prüfungsfragen</h1>" +
+      '<p class="muted">Die Fragen aus der Prüfung „' + esc(FOKUS.quelle) + "“. Der Lernstand ist derselbe wie im normalen Lernmodus.</p>" +
+      '<div class="stats">' +
+      '<div class="stat"><b>' + n + "</b><span>Fragen</span></div>" +
+      '<div class="stat"><b style="color:var(--ok)">' + z.gelernt + "</b><span>gelernt</span></div>" +
+      '<div class="stat"><b style="color:var(--warn)">' + z.lernend + "</b><span>in Arbeit</span></div>" +
+      '<div class="stat"><b>' + z.neu + "</b><span>neu</span></div></div>" +
+      fortschrittsBalken(z, n) +
+      '<p class="small muted" style="margin-top:8px">Eine Frage gilt als gelernt, wenn du sie ' + GELERNT_AB_BOX + "× hintereinander richtig beantwortet hast.</p></div>";
+
+    html += '<div class="card"><h2>Lernmodus · Fokus</h2><p class="muted">Karten durchgehen mit sofortigem Feedback, nur mit diesen ' + n +
+      " Fragen. Falsch beantwortete Fragen kommen kurz danach und beim nächsten Mal zuerst wieder. Wo die Frage in der Prüfung anders gestellt war, steht nach dem Prüfen ein Hinweis.</p>" +
+      '<label class="small muted" for="filter">Welche Karten?</label>' +
+      '<select id="filter" style="width:100%;margin:4px 0 10px">' +
+      '<option value="offen">Noch nicht gelernte (' + (z.neu + z.lernend) + ")</option>" +
+      '<option value="schwierig">Nur bisher falsch beantwortete (' + schwierig + ")</option>" +
+      '<option value="neu">Nur neue (' + z.neu + ")</option>" +
+      '<option value="alle">Alle Karten (' + n + ")</option></select>" +
+      '<button class="btn primary" id="start-lernen">Lernen starten</button></div>';
+    $app.innerHTML = html;
+
+    var sel = document.getElementById("filter");
+    if (z.neu + z.lernend === 0) sel.value = "alle";
+    document.getElementById("start-lernen").onclick = function () {
+      lernSitzungStarten(sel.value, true);
+      location.hash = "#/lernen";
+    };
   }
 
   // ---------- Fragenübersicht ----------
